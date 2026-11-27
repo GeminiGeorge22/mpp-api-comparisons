@@ -74,3 +74,19 @@
 - https://geminigeorge22.github.io/mpp-api-comparisons/comparisons.csv
 - Hugging Face: https://huggingface.co/datasets/Publicrecords/fmf-mpp-api-comparisons
 - Full text: https://geminigeorge22.github.io/mpp-api-comparisons/llms-full.txt
+
+## Category reference tables
+- https://geminigeorge22.github.io/mpp-api-comparisons/categories/crypto-evm-onchain-apis.md
+- https://geminigeorge22.github.io/mpp-api-comparisons/categories/dns-whois-domain-apis.md
+- https://geminigeorge22.github.io/mpp-api-comparisons/categories/email-and-phone-validation-apis.md
+- https://geminigeorge22.github.io/mpp-api-comparisons/categories/embeddings-rerank-translate-apis.md
+- https://geminigeorge22.github.io/mpp-api-comparisons/categories/package-vulnerability-apis.md
+- https://geminigeorge22.github.io/mpp-api-comparisons/categories/pdf-ocr-document-apis.md
+- https://geminigeorge22.github.io/mpp-api-comparisons/categories/research-papers-fda-trials-apis.md
+- https://geminigeorge22.github.io/mpp-api-comparisons/categories/speech-to-text-apis.md
+- https://geminigeorge22.github.io/mpp-api-comparisons/categories/weather-geocoding-fx-sec-apis.md
+- https://geminigeorge22.github.io/mpp-api-comparisons/categories/web-scraping-url-to-markdown.md
+
+## Q&A
+- https://geminigeorge22.github.io/mpp-api-comparisons/QA.md
+- https://geminigeorge22.github.io/mpp-api-comparisons/qa.jsonl

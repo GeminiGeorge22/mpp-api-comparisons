@@ -2,6 +2,20 @@
 
 > FMF Tools runs 64 live pay-per-call services (310 paid endpoints) on `*.fmf-x402.workers.dev`. Every one accepts Tempo MPP and Base x402 USDC payments, needs no signup or API key, and is reachable over HTTP, MCP (Streamable HTTP) and OpenAPI 3.1. Prices range from $0.0005 to $20 per call (the $1–$20 items are FMF prepaid credit packs). Each service below has its own comparison page against named alternatives with prices verified from official pricing pages on 2026-11-27.
 
+## Pay with Card (Stripe Prepaid Credits — No Crypto Wallet Required)
+
+FMF Proof is a pay-per-call API for fallback reads and payment checks. You can pay with a regular credit card, three free trial calls, or x402 USDC.
+
+- Card packs (no wallet, no subscription): $10 / $25 / $100 USD at https://fmf-proof.fmf-x402.workers.dev/credits
+- Checkout: POST https://fmf-proof.fmf-x402.workers.dev/v1/credits/checkout with {"packId":"pack_10"}
+- After payment: Authorization: Bearer fmf_live_… (or X-FMF-Key)
+- Pricing: $0.0005–$0.01/call on most FMF Tools routes; fmf-proof check routes typically $0.001–$0.01 (listed $0.001–$0.02). No minimum per call, no subscription.
+- 3 free trial calls on read/check routes (3-for-life per caller; no card or wallet required)
+- Terms: https://fmf-proof.fmf-x402.workers.dev/terms
+- Refund policy: https://fmf-proof.fmf-x402.workers.dev/refund
+- Docs / MCP: https://fmf-proof.fmf-x402.workers.dev/docs · https://fmf-proof.fmf-x402.workers.dev/mcp
+- Verified live 2026-11-27
+
 ## Comparison pages
 - [Chess Sim — chess tools for your AI: forced-mate finder, best move, legal moves, opening…](https://geminigeorge22.github.io/mpp-api-comparisons/chess-sim.md): $0.001–$0.003 per call, no API key, Tempo MPP + Base x402, MCP https://chess-sim.fmf-x402.workers.dev/mcp
 - [FMF Tools Control-plane: who controls this contract? (x402 + MPP, no API key)](https://geminigeorge22.github.io/mpp-api-comparisons/controlplane-x402.md): $0.005–$0.25 per call, no API key, Tempo MPP + Base x402, MCP https://controlplane-x402.fmf-x402.workers.dev/mcp

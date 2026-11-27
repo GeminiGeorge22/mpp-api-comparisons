@@ -4,7 +4,7 @@
 
 Category: Agent reliability and utility checks. Verified 2026-11-27. Live endpoint base: <https://black-friday-deals.fmf-x402.workers.dev>. MCP server: `https://black-friday-deals.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Find the biggest Black Friday discounts across 550+ US and Canadian stores in one call. Search by product, brand, store, category, country, price or minimum % off. Brand searches return exact matches (the brand itself) apart from similar items from other brands, each labelled. Every deal shows the store, title, brand, deal price, the store-stated was price, discount %, link and when we last saw it, plus our own price history: first price we saw, lowest we have seen, and a flag when we have never seen the item at its was price, so inflated was prices stand out. $0.003 per call, USDC via x402 on Base or MPP on Tempo; no strong match means no charge. Free: one 3-row preview a day (?free_preview
+**What it does:** Find the biggest Black Friday discounts across 550+ US and Canadian stores in one call. Search by product, brand, store, category, country, price or minimum % off. Brand searches return exact matches (the brand itself) apart from similar items from other brands, each labelled. Every deal shows the store, title, brand, deal price, the store-stated was price, discount %, link and when we last saw it, plus our own price history: first price we saw, lowest we have seen, and a flag when we have never seen the item at its was price, so inflated was prices stand out. $0.003 per call, USDC via x402 on Base or MPP on Tempo; no strong match means no charge. Free: one 3-row preview a day…
 
 ## Comparison table
 

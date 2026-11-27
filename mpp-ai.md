@@ -4,7 +4,7 @@
 
 Category: AI: embeddings, rerank, translate, chat, NLP. Verified 2026-11-27. Live endpoint base: <https://mpp-ai.fmf-x402.workers.dev>. MCP server: `https://mpp-ai.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Pay-per-call AI primitives for agents: chat completions with small open models (Gemma 4 26B-A4B, Granite 4 Micro, gpt-oss-20b), machine translation (100 languages), multilingual and English embeddings (bge-m3, bge-small/base/large, qwen3-embedding), cross-encoder reranking, semantic similarity, zero-shot classification, sentiment, summarization, language detection, keyword extraction and PII/secret redaction. Most routes $0.0005, each with a free ?sample=1. Open models with commercial-use licences (Apache-2.0, MIT). No account or API key: pay per call with MPP on Tempo (USDC.e or pathUSD). Invalid input, a failed model call or the daily capacity limit returns 402 and is not charged. Docs: ht
+**What it does:** Pay-per-call AI primitives for agents: chat completions with small open models (Gemma 4 26B-A4B, Granite 4 Micro, gpt-oss-20b), machine translation (100 languages), multilingual and English embeddings (bge-m3, bge-small/base/large, qwen3-embedding), cross-encoder reranking, semantic similarity, zero-shot classification, sentiment, summarization, language detection, keyword extraction and PII/secret redaction. Most routes $0.0005, each with a free ?sample=1. Open models with commercial-use licences (Apache-2.0, MIT). No account or API key: pay per call with MPP on Tempo (USDC.e or pathUSD). Invalid input, a failed model call or the daily capacity limit returns 402 and is not charged. Docs…
 
 ## Comparison table
 

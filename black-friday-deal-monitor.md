@@ -4,7 +4,7 @@
 
 Category: Agent reliability and utility checks. Verified 2026-11-27. Live endpoint base: <https://black-friday-deal-monitor.fmf-x402.workers.dev>. MCP server: `https://black-friday-deal-monitor.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Get a signed webhook the moment a Black Friday or Cyber Monday price drops: price drop alert and price tracker for any product or search across 550+ US and Canadian stores. $0.01 per watch, paid once, checked on every refresh of our deal data through Wed Dec 2, 2026 (two days past Cyber Monday, Nov 30). POST /watch with product words or a product URL, an optional store and category, and a target price or minimum % off, plus an optional HTTPS webhook. You get a watch_id and a signing secret; GET /watch/<watch_id> shows status and hits for free, and matches are POSTed to your webhook signed with HMAC-SHA256. Bad input gets a plain 400, never a charge. Was prices are store-stated and flagged wh
+**What it does:** Get a signed webhook the moment a Black Friday or Cyber Monday price drops: price drop alert and price tracker for any product or search across 550+ US and Canadian stores. $0.01 per watch, paid once, checked on every refresh of our deal data through Wed Dec 2, 2026 (two days past Cyber Monday, Nov 30). POST /watch with product words or a product URL, an optional store and category, and a target price or minimum % off, plus an optional HTTPS webhook. You get a watch_id and a signing secret; GET /watch/<watch_id> shows status and hits for free, and matches are POSTed to your webhook signed with HMAC-SHA256. Bad input gets a plain 400, never a charge. Was prices are store-stated and flagged…
 
 ## Comparison table
 

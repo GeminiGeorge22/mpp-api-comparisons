@@ -4,7 +4,7 @@
 
 Category: Pokémon TCG simulator. Verified 2026-11-27. Live endpoint base: <https://pokemon-tcg-sim.fmf-x402.workers.dev>. MCP server: `https://pokemon-tcg-sim.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Pokémon TCG Sim: a Pokémon TCG simulator inside your AI (MCP server + pay-per-call API). Goldfish simulator (setup mulligans, prizes, draws by turn), exact prize card odds, draw and opening-hand odds, plus a FREE Standard/Expanded deck check (60 cards, 4-copy rule, Basic Pokémon, ACE SPEC, Radiant, regulation marks, reprint rule). Paid tools from $0.001 via MPP on Tempo, no account; invalid input is never charged. Docs: https://pokemon-tcg-sim.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://pokemon-tcg-sim.fmf-x402.workers.dev/llms.txt and https://pokemon-tcg-sim.fmf-x4
+**What it does:** Pokémon TCG Sim: a Pokémon TCG simulator inside your AI (MCP server + pay-per-call API). Goldfish simulator (setup mulligans, prizes, draws by turn), exact prize card odds, draw and opening-hand odds, plus a FREE Standard/Expanded deck check (60 cards, 4-copy rule, Basic Pokémon, ACE SPEC, Radiant, regulation marks, reprint rule). Paid tools from $0.001 via MPP on Tempo, no account; invalid input is never charged. Docs: https://pokemon-tcg-sim.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://pokemon-tcg-sim.fmf-x402.workers.dev/llms.txt and…
 
 ## Comparison table
 

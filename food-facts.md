@@ -4,7 +4,7 @@
 
 Category: Nutrition, food search, barcode and TDEE. Verified 2026-11-27. Live endpoint base: <https://food-facts.fmf-x402.workers.dev>. MCP server: `https://food-facts.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Nutrition for a meal written in plain words ("2 large eggs, 1 cup cooked white rice, 1 tbsp olive oil"): each item matched to a USDA FoodData Central record, quantity converted to grams from USDA portion weights, 19 nutrients per item and totals, with the match and the gram basis shown so nothing is a guess. Also barcode lookup (Open Food Facts: nutrients, Nutri-Score, NOVA, allergens) and BMR / TDEE / BMI / macro targets (Mifflin-St Jeor, Harris-Benedict, Katch-McArdle). Docs: https://food-facts.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://food-facts.fmf-x402.worker
+**What it does:** Nutrition for a meal written in plain words ("2 large eggs, 1 cup cooked white rice, 1 tbsp olive oil"): each item matched to a USDA FoodData Central record, quantity converted to grams from USDA portion weights, 19 nutrients per item and totals, with the match and the gram basis shown so nothing is a guess. Also barcode lookup (Open Food Facts: nutrients, Nutri-Score, NOVA, allergens) and BMR / TDEE / BMI / macro targets (Mifflin-St Jeor, Harris-Benedict, Katch-McArdle). Docs: https://food-facts.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable…
 
 ## Comparison table
 

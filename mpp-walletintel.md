@@ -4,7 +4,7 @@
 
 Category: Base wallet intel and x402 seller revenue check. Verified 2026-11-27. Live endpoint base: <https://mpp-walletintel.fmf-x402.workers.dev>. MCP server: `https://mpp-walletintel.fmf-x402.workers.dev/mcp`.
 
-**What it does:** On-chain wallet analytics for AI agents, from raw Base USDC transfers: x402/MPP seller revenue and wash check (weekly payers, new payers, net of round trips, median per wallet, concentration flags) at $0.02; wallet USDC flows and top counterparties at $0.01; wallet snapshot (ETH, USDC, nonce, contract/7702) at $0.003. Public chain data only, no labels. Pay with MPP on Tempo (USDC.e/pathUSD) or x402 on Base (USDC). Invalid input or RPC failure returns 402 and is not charged. Docs: https://mpp-walletintel.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://mpp-walletintel.fmf
+**What it does:** On-chain wallet analytics for AI agents, from raw Base USDC transfers: x402/MPP seller revenue and wash check (weekly payers, new payers, net of round trips, median per wallet, concentration flags) at $0.02; wallet USDC flows and top counterparties at $0.01; wallet snapshot (ETH, USDC, nonce, contract/7702) at $0.003. Public chain data only, no labels. Pay with MPP on Tempo (USDC.e/pathUSD) or x402 on Base (USDC). Invalid input or RPC failure returns 402 and is not charged. Docs: https://mpp-walletintel.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable…
 
 ## Comparison table
 

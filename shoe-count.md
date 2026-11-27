@@ -4,7 +4,7 @@
 
 Category: Agent reliability and utility checks. Verified 2026-11-27. Live endpoint base: <https://shoe-count.fmf-x402.workers.dev>. MCP server: `https://shoe-count.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Pay-per-call Hi-Lo, KO, Omega II, Hi-Opt I, Zen and Wong Halves shoe counts, with true count, decks remaining, Illustrious 18 deviations, a training advantage estimate, and a compact HUD / TTS readout for glasses and video review. The API takes already-detected cards — not raw camera video. Intended use: training, home practice, streaming and video review only. Using a counting device at a live casino table may be illegal (for example in Nevada) and is typically against casino rules. Do not use this API for live casino play. Docs: https://shoe-count.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config
+**What it does:** Pay-per-call Hi-Lo, KO, Omega II, Hi-Opt I, Zen and Wong Halves shoe counts, with true count, decks remaining, Illustrious 18 deviations, a training advantage estimate, and a compact HUD / TTS readout for glasses and video review. The API takes already-detected cards — not raw camera video. Intended use: training, home practice, streaming and video review only. Using a counting device at a live casino table may be illegal (for example in Nevada) and is typically against casino rules. Do not use this API for live casino play. Docs: https://shoe-count.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP…
 
 ## Comparison table
 

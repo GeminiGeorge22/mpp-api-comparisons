@@ -4,7 +4,7 @@
 
 Category: Is it safe to install this npm/PyPI package?. Verified 2026-11-27. Live endpoint base: <https://npm-pre-install-report.fmf-x402.workers.dev>. MCP server: `https://npm-pre-install-report.fmf-x402.workers.dev/mcp`.
 
-**What it does:** POST /mpp/package/check {ecosystem: npm|pypi, name, version?} for $0.005. Returns exists, verdict (ok|caution|block) with reasons, latest, published_at, age_days, weekly_downloads, maintainers, install scripts, deprecated, OSV advisories, typo-squat match, license, attributed sources and fetched_at. Invalid input or a registry outage returns 402 and is not charged. Free sample: ?test=1. Also: POST /v1/preinstall-report for the original exact-version npm tarball-versus-git report. Docs: https://npm-pre-install-report.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://npm-pr
+**What it does:** POST /mpp/package/check {ecosystem: npm|pypi, name, version?} for $0.005. Returns exists, verdict (ok|caution|block) with reasons, latest, published_at, age_days, weekly_downloads, maintainers, install scripts, deprecated, OSV advisories, typo-squat match, license, attributed sources and fetched_at. Invalid input or a registry outage returns 402 and is not charged. Free sample: ?test=1. Also: POST /v1/preinstall-report for the original exact-version npm tarball-versus-git report. Docs: https://npm-pre-install-report.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable…
 
 ## Comparison table
 

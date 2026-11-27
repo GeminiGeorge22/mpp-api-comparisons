@@ -4,7 +4,7 @@
 
 Category: Dev & data utils: IBAN, GTIN, ISIN, crypto addresses, JWT, hashes, cron, CSV. Verified 2026-11-27. Live endpoint base: <https://mpp-utils.fmf-x402.workers.dev>. MCP server: `https://mpp-utils.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Deterministic utilities agents call constantly, at $0.001 per call and batched (up to 100 items): IBAN, EAN/UPC/ISBN, ISIN/CUSIP/SEDOL and card-number checks; multi-chain address validation; JWT decode, hashes/HMAC, semver, URL + Public Suffix parsing, UUID/ULID; cron and RRULE expansion, business days, time-zone conversion; string similarity and slugs; geodesic distance and geohash; CSV<->JSON. Pure compute, nothing stored. Pay with MPP on Tempo (USDC.e/pathUSD) or x402 on Base (USDC). Invalid input returns 402 and is not charged. Docs: https://mpp-utils.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP 
+**What it does:** Deterministic utilities agents call constantly, at $0.001 per call and batched (up to 100 items): IBAN, EAN/UPC/ISBN, ISIN/CUSIP/SEDOL and card-number checks; multi-chain address validation; JWT decode, hashes/HMAC, semver, URL + Public Suffix parsing, UUID/ULID; cron and RRULE expansion, business days, time-zone conversion; string similarity and slugs; geodesic distance and geohash; CSV<->JSON. Pure compute, nothing stored. Pay with MPP on Tempo (USDC.e/pathUSD) or x402 on Base (USDC). Invalid input returns 402 and is not charged. Docs: https://mpp-utils.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP…
 
 ## Comparison table
 

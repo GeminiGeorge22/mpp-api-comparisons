@@ -4,7 +4,7 @@
 
 Category: Dota 2 duel/build simulator. Verified 2026-11-27. Live endpoint base: <https://dota2-sim.fmf-x402.workers.dev>. MCP server: `https://dota2-sim.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Dota 2 Sim: a Dota 2 simulator inside your AI (MCP server + pay-per-call API). Build calculator (hero + level + items → HP, armor, EHP, damage, attack speed, DPS with crits) and a right-click duel simulator (pseudo-random crits and evasion), plus FREE hero and item lookups. Paid tools from $0.001 via MPP on Tempo, no account; invalid input is never charged. Docs: https://dota2-sim.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://dota2-sim.fmf-x402.workers.dev/llms.txt and https://dota2-sim.fmf-x402.workers.dev/openapi.json. MCP (Streamable HTTP): https://dota2-sim.fmf-x4
+**What it does:** Dota 2 Sim: a Dota 2 simulator inside your AI (MCP server + pay-per-call API). Build calculator (hero + level + items → HP, armor, EHP, damage, attack speed, DPS with crits) and a right-click duel simulator (pseudo-random crits and evasion), plus FREE hero and item lookups. Paid tools from $0.001 via MPP on Tempo, no account; invalid input is never charged. Docs: https://dota2-sim.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://dota2-sim.fmf-x402.workers.dev/llms.txt and https://dota2-sim.fmf-x402.workers.dev/openapi.json. MCP (Streamable HTTP)…
 
 ## Comparison table
 

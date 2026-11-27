@@ -4,7 +4,7 @@
 
 Category: Research data: papers/DOI, FDA labels, recalls, clinical trials, LEI. Verified 2026-11-27. Live endpoint base: <https://mpp-research.fmf-x402.workers.dev>. MCP server: `https://mpp-research.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Pay-per-call research data for AI agents: scholarly paper search and DOI metadata (Crossref, 150M+ works), FDA drug labels, FAERS adverse-event signals and food/drug/device recalls (openFDA), clinical trial search and study details (ClinicalTrials.gov), and global legal-entity lookup with parents (GLEIF LEI). Clean, normalized JSON. No account or API key: pay per call with MPP on Tempo (USDC.e or pathUSD). No match, invalid input or upstream failure returns 402 and is not charged. Docs: https://mpp-research.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://mpp-research.fm
+**What it does:** Pay-per-call research data for AI agents: scholarly paper search and DOI metadata (Crossref, 150M+ works), FDA drug labels, FAERS adverse-event signals and food/drug/device recalls (openFDA), clinical trial search and study details (ClinicalTrials.gov), and global legal-entity lookup with parents (GLEIF LEI). Clean, normalized JSON. No account or API key: pay per call with MPP on Tempo (USDC.e or pathUSD). No match, invalid input or upstream failure returns 402 and is not charged. Docs: https://mpp-research.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable…
 
 ## Comparison table
 

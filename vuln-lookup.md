@@ -4,7 +4,7 @@
 
 Category: Package vulnerability lookup (OSV-backed). Verified 2026-11-27. Live endpoint base: <https://vuln-lookup.fmf-x402.workers.dev>. MCP server: `https://vuln-lookup.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Check up to 100 package versions (npm, PyPI, Maven, Go, crates.io, RubyGems, NuGet, Packagist, Pub, Hex, Debian, Alpine... or purls) for known vulnerabilities in one call. Per package: advisory ids with CVE aliases, summary, CVSS vector and computed base score, severity, fixed versions and the lowest upgrade that clears them, CISA KEV known-exploited flag and FIRST EPSS exploit probability. Data: OSV.dev, CISA KEV, FIRST EPSS. Docs: https://vuln-lookup.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://vuln-lookup.fmf-x402.workers.dev/llms.txt and https://vuln-lookup.fmf-x
+**What it does:** Check up to 100 package versions (npm, PyPI, Maven, Go, crates.io, RubyGems, NuGet, Packagist, Pub, Hex, Debian, Alpine... or purls) for known vulnerabilities in one call. Per package: advisory ids with CVE aliases, summary, CVSS vector and computed base score, severity, fixed versions and the lowest upgrade that clears them, CISA KEV known-exploited flag and FIRST EPSS exploit probability. Data: OSV.dev, CISA KEV, FIRST EPSS. Docs: https://vuln-lookup.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://vuln-lookup.fmf-x402.workers.dev/llms.txt and…
 
 ## Comparison table
 

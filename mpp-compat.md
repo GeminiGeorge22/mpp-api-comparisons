@@ -4,7 +4,7 @@
 
 Category: Drop-in OpenWeather / Mapbox / SEC EDGAR compatible routes. Verified 2026-11-27. Live endpoint base: <https://mpp-compat.fmf-x402.workers.dev>. MCP server: `https://mpp-compat.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Drop-in, request- and response-compatible routes for the most-paid MPP data APIs, from sources that allow commercial reuse: OpenWeather-shaped current weather, 5-day/3-hour forecast and geocoding (MET Norway + GeoNames), Mapbox-shaped city geocoding (GeoNames), and SEC EDGAR submissions, company facts and concepts (public domain). Same paths as the "via Locus" listings, so switching is a base-URL change. Pay per call with MPP on Tempo (USDC.e/pathUSD) or x402 on Base (USDC). Invalid input or upstream failure returns 402 and is not charged. Not affiliated with OpenWeather, Mapbox or the SEC. Docs: https://mpp-compat.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the T
+**What it does:** Drop-in, request- and response-compatible routes for the most-paid MPP data APIs, from sources that allow commercial reuse: OpenWeather-shaped current weather, 5-day/3-hour forecast and geocoding (MET Norway + GeoNames), Mapbox-shaped city geocoding (GeoNames), and SEC EDGAR submissions, company facts and concepts (public domain). Same paths as the "via Locus" listings, so switching is a base-URL change. Pay per call with MPP on Tempo (USDC.e/pathUSD) or x402 on Base (USDC). Invalid input or upstream failure returns 402 and is not charged. Not affiliated with OpenWeather, Mapbox or the SEC. Docs: https://mpp-compat.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the…
 
 ## Comparison table
 

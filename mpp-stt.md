@@ -4,7 +4,7 @@
 
 Category: Speech-to-text (Deepgram-compatible). Verified 2026-11-27. Live endpoint base: <https://mpp-stt.fmf-x402.workers.dev>. MCP server: `https://mpp-stt.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Drop-in Deepgram-shaped speech-to-text for AI agents on MPP. POST {"url": "..."} (or raw audio bytes) to /deepgram/transcribe — the same path and response shape as "Deepgram via Locus MPP", whose transcribe route is no longer in its live OpenAPI — or to Deepgram-native /v1/listen. Returns results.channels[0].alternatives[0].transcript with word timestamps. Whisper large-v3-turbo on Cloudflare Workers AI; $0.008 per file up to 4.5 MB (~4 min). No account or API key: pay per call with MPP on Tempo (USDC.e or pathUSD). Bad URL or unreadable audio returns 402 and is not charged. Docs: https://mpp-stt.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx
+**What it does:** Drop-in Deepgram-shaped speech-to-text for AI agents on MPP. POST {"url": "..."} (or raw audio bytes) to /deepgram/transcribe — the same path and response shape as "Deepgram via Locus MPP", whose transcribe route is no longer in its live OpenAPI — or to Deepgram-native /v1/listen. Returns results.channels[0].alternatives[0].transcript with word timestamps. Whisper large-v3-turbo on Cloudflare Workers AI; $0.008 per file up to 4.5 MB (~4 min). No account or API key: pay per call with MPP on Tempo (USDC.e or pathUSD). Bad URL or unreadable audio returns 402 and is not charged. Docs: https://mpp-stt.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK…
 
 ## Comparison table
 

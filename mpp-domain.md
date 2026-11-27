@@ -4,7 +4,7 @@
 
 Category: Domain health: WHOIS/RDAP, age, availability, headers, SPF/DMARC. Verified 2026-11-27. Live endpoint base: <https://mpp-domain.fmf-x402.workers.dev>. MCP server: `https://mpp-domain.fmf-x402.workers.dev/mcp`.
 
-**What it does:** POST /mpp/domain/report {domain} for $0.005 returns registration, DNS, email auth, TLS and HTTP security in one call (not charged on invalid input; free sample ?test=1). Also pay-per-call domain and website diagnostics for agents: RDAP WHOIS (registrar, dates, status, nameservers), bulk domain age and availability (20 per call), HTTP status and redirect chains (10 URLs per call), security-header grading, and SPF/DMARC/DKIM/MX email-auth audits. 2-10x cheaper than the x402 DNS/WHOIS, header and email-auth checkers agents pay for today. Pay with MPP on Tempo (USDC.e/pathUSD) or x402 on Base (USDC). Invalid input or upstream failure returns 402 and is not charged. Docs: https://mpp-domain.fmf-x
+**What it does:** POST /mpp/domain/report {domain} for $0.005 returns registration, DNS, email auth, TLS and HTTP security in one call (not charged on invalid input; free sample ?test=1). Also pay-per-call domain and website diagnostics for agents: RDAP WHOIS (registrar, dates, status, nameservers), bulk domain age and availability (20 per call), HTTP status and redirect chains (10 URLs per call), security-header grading, and SPF/DMARC/DKIM/MX email-auth audits. 2-10x cheaper than the x402 DNS/WHOIS, header and email-auth checkers agents pay for today. Pay with MPP on Tempo (USDC.e/pathUSD) or x402 on Base (USDC). Invalid input or upstream failure returns 402 and is not charged. Docs…
 
 ## Comparison table
 

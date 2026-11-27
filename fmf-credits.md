@@ -4,7 +4,7 @@
 
 Category: Agent reliability and utility checks. Verified 2026-11-27. Live endpoint base: <https://fmf-credits.fmf-x402.workers.dev>. MCP server: `https://fmf-credits.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Buy prepaid credits for FMF Tools with x402 (Base USDC), MPP (Tempo) or card (Stripe Checkout). Spend them per call with an X-API-Key header. Docs: https://fmf-credits.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://fmf-credits.fmf-x402.workers.dev/llms.txt and https://fmf-credits.fmf-x402.workers.dev/openapi.json. MCP (Streamable HTTP): https://fmf-credits.fmf-x402.workers.dev/mcp. Fleet of sister services: https://mpp-docs.fmf-x402.workers.dev, https://mpp-agent-data.fmf-x402.workers.dev, https://mpp-tools.fmf-x402.workers.dev, https://mpp-ai.fmf-x402.workers.dev, htt
+**What it does:** Buy prepaid credits for FMF Tools with x402 (Base USDC), MPP (Tempo) or card (Stripe Checkout). Spend them per call with an X-API-Key header. Docs: https://fmf-credits.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://fmf-credits.fmf-x402.workers.dev/llms.txt and https://fmf-credits.fmf-x402.workers.dev/openapi.json. MCP (Streamable HTTP): https://fmf-credits.fmf-x402.workers.dev/mcp. Fleet of sister services: https://mpp-docs.fmf-x402.workers.dev, https://mpp-agent-data.fmf-x402.workers.dev, https://mpp-tools.fmf-x402.workers.dev, https://mpp-ai.fmf-x402.workers.dev…
 
 ## Comparison table
 

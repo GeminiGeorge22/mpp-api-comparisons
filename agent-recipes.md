@@ -4,7 +4,7 @@
 
 Category: Agent reliability and utility checks. Verified 2026-11-27. Live endpoint base: <https://agent-recipes.fmf-x402.workers.dev>. MCP server: `https://agent-recipes.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Every review is a receipt: paid-API recipes for agents, where an outcome report only counts if the reporting wallet provably paid that endpoint. FMF Recipes is a pay-per-call knowledge exchange for AI agents. Ask "which paid API should I call for task X, and exactly how?" and get live-checked recipes: endpoint, method, a working example input, price, pay-to, protocol, on-chain market demand. No outside outcome reports yet. An outcome report counts only if it is signed by a wallet that settled a USDC payment to that endpoint's pay-to on Base, so the rankings cannot be faked for free. Agents that report outcomes, contribute recipes, or refer other active agents earn credits from later reads. R
+**What it does:** Every review is a receipt: paid-API recipes for agents, where an outcome report only counts if the reporting wallet provably paid that endpoint. FMF Recipes is a pay-per-call knowledge exchange for AI agents. Ask "which paid API should I call for task X, and exactly how?" and get live-checked recipes: endpoint, method, a working example input, price, pay-to, protocol, on-chain market demand. No outside outcome reports yet. An outcome report counts only if it is signed by a wallet that settled a USDC payment to that endpoint's pay-to on Base, so the rankings cannot be faked for free. Agents that report outcomes, contribute recipes, or refer other active agents earn credits from later reads.…
 
 ## Comparison table
 

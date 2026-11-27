@@ -4,7 +4,7 @@
 
 Category: Counter-Strike 2 economy simulator. Verified 2026-11-27. Live endpoint base: <https://cs2-sim.fmf-x402.workers.dev>. MCP server: `https://cs2-sim.fmf-x402.workers.dev/mcp`.
 
-**What it does:** CS2 Sim: a Counter-Strike 2 economy simulator inside your AI (MCP server + pay-per-call API). FREE money rules and next-round money calculator (loss bonus ladder, win/plant rewards, $16k cap); paid buy/force/eco decision and Monte Carlo half simulation. From $0.001 via MPP on Tempo, no account; invalid input is never charged. Docs: https://cs2-sim.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://cs2-sim.fmf-x402.workers.dev/llms.txt and https://cs2-sim.fmf-x402.workers.dev/openapi.json. MCP (Streamable HTTP): https://cs2-sim.fmf-x402.workers.dev/mcp. Fleet of sister serv
+**What it does:** CS2 Sim: a Counter-Strike 2 economy simulator inside your AI (MCP server + pay-per-call API). FREE money rules and next-round money calculator (loss bonus ladder, win/plant rewards, $16k cap); paid buy/force/eco decision and Monte Carlo half simulation. From $0.001 via MPP on Tempo, no account; invalid input is never charged. Docs: https://cs2-sim.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://cs2-sim.fmf-x402.workers.dev/llms.txt and https://cs2-sim.fmf-x402.workers.dev/openapi.json. MCP (Streamable HTTP): https://cs2-sim.fmf-x402.workers.dev/mcp. Fleet of sister…
 
 ## Comparison table
 

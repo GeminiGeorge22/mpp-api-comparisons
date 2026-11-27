@@ -4,7 +4,7 @@
 
 Category: Headless browser: screenshot, JS render, PDF. Verified 2026-11-27. Live endpoint base: <https://mpp-browser.fmf-x402.workers.dev>. MCP server: `https://mpp-browser.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Pay-per-call headless Chrome for AI agents: website screenshots (viewport or full page, PNG/JPEG, mobile, dark mode), JavaScript-rendered page content as Markdown, text or HTML, and print-to-PDF. No account or API key: pay per call with MPP on Tempo (USDC.e or pathUSD). Invalid input, unreachable pages, a busy browser or reached daily capacity return 402 and are not charged. Docs: https://mpp-browser.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://mpp-browser.fmf-x402.workers.dev/llms.txt and https://mpp-browser.fmf-x402.workers.dev/openapi.json. MCP (Streamable HTTP): 
+**What it does:** Pay-per-call headless Chrome for AI agents: website screenshots (viewport or full page, PNG/JPEG, mobile, dark mode), JavaScript-rendered page content as Markdown, text or HTML, and print-to-PDF. No account or API key: pay per call with MPP on Tempo (USDC.e or pathUSD). Invalid input, unreachable pages, a busy browser or reached daily capacity return 402 and are not charged. Docs: https://mpp-browser.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://mpp-browser.fmf-x402.workers.dev/llms.txt and https://mpp-browser.fmf-x402.workers.dev/openapi.json. MCP (Streamable HTTP)…
 
 ## Comparison table
 

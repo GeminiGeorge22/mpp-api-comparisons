@@ -4,7 +4,7 @@
 
 Category: Disney Lorcana simulator. Verified 2026-11-27. Live endpoint base: <https://lorcana-sim.fmf-x402.workers.dev>. MCP server: `https://lorcana-sim.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Lorcana Sim: a Disney Lorcana simulator inside your AI (MCP server + pay-per-call API). Goldfish simulator (ink drops, alter-hand mulligan, plays by turn), inkable-count odds, draw odds, plus a FREE deck check (60+ cards, 4 copies, 2 inks, Core/Infinity legality). Paid tools from $0.001 via MPP on Tempo, no account; invalid input is never charged. Docs: https://lorcana-sim.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://lorcana-sim.fmf-x402.workers.dev/llms.txt and https://lorcana-sim.fmf-x402.workers.dev/openapi.json. MCP (Streamable HTTP): https://lorcana-sim.fmf-x402
+**What it does:** Lorcana Sim: a Disney Lorcana simulator inside your AI (MCP server + pay-per-call API). Goldfish simulator (ink drops, alter-hand mulligan, plays by turn), inkable-count odds, draw odds, plus a FREE deck check (60+ cards, 4 copies, 2 inks, Core/Infinity legality). Paid tools from $0.001 via MPP on Tempo, no account; invalid input is never charged. Docs: https://lorcana-sim.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://lorcana-sim.fmf-x402.workers.dev/llms.txt and https://lorcana-sim.fmf-x402.workers.dev/openapi.json. MCP (Streamable HTTP)…
 
 ## Comparison table
 

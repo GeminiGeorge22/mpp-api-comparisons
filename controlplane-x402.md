@@ -4,7 +4,7 @@
 
 Category: Who controls this contract? proxy/admin/Safe/timelock. Verified 2026-11-27. Live endpoint base: <https://controlplane-x402.fmf-x402.workers.dev>. MCP server: `https://controlplane-x402.fmf-x402.workers.dev/mcp`.
 
-**What it does:** EVM contract control-plane snapshot at a pinned finalized block (Ethereum or Base): is_proxy, EIP-1967 implementation, controller (ProxyAdmin owner / owner() / admin()), controller kind (eoa, safe, timelock, contract), Safe threshold and owner count, timelock min delay. Matches 24/24 records of an independently reviewed public dataset. Docs: https://controlplane-x402.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://controlplane-x402.fmf-x402.workers.dev/llms.txt and https://controlplane-x402.fmf-x402.workers.dev/openapi.json. MCP (Streamable HTTP): https://controlplane-x
+**What it does:** EVM contract control-plane snapshot at a pinned finalized block (Ethereum or Base): is_proxy, EIP-1967 implementation, controller (ProxyAdmin owner / owner() / admin()), controller kind (eoa, safe, timelock, contract), Safe threshold and owner count, timelock min delay. Matches 24/24 records of an independently reviewed public dataset. Docs: https://controlplane-x402.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://controlplane-x402.fmf-x402.workers.dev/llms.txt and https://controlplane-x402.fmf-x402.workers.dev/openapi.json. MCP (Streamable HTTP)…
 
 ## Comparison table
 

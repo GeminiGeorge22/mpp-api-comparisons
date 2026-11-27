@@ -4,7 +4,7 @@
 
 Category: Magic: The Gathering simulator. Verified 2026-11-27. Live endpoint base: <https://mtg-sim.fmf-x402.workers.dev>. MCP server: `https://mtg-sim.fmf-x402.workers.dev/mcp`.
 
-**What it does:** MTG Sim: a Magic: The Gathering simulator inside your AI (MCP server + pay-per-call API). Goldfish simulator and London mulligan sim for a pasted decklist (seeded Monte Carlo), draw odds and opening-hand odds (exact hypergeometric, joint odds for several cards, on the play or draw), land count and colored-source calculator, plus a FREE deck legality check (Standard, Pioneer, Modern, Legacy, Vintage, Pauper, Commander/EDH color identity and ban list) with mana curve. Works in Claude, ChatGPT, Cursor and VS Code. Paid tools from $0.001 via MPP on Tempo, no account; invalid input is never charged. Docs: https://mtg-sim.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the 
+**What it does:** MTG Sim: a Magic: The Gathering simulator inside your AI (MCP server + pay-per-call API). Goldfish simulator and London mulligan sim for a pasted decklist (seeded Monte Carlo), draw odds and opening-hand odds (exact hypergeometric, joint odds for several cards, on the play or draw), land count and colored-source calculator, plus a FREE deck legality check (Standard, Pioneer, Modern, Legacy, Vintage, Pauper, Commander/EDH color identity and ban list) with mana curve. Works in Claude, ChatGPT, Cursor and VS Code. Paid tools from $0.001 via MPP on Tempo, no account; invalid input is never charged. Docs: https://mtg-sim.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the…
 
 ## Comparison table
 

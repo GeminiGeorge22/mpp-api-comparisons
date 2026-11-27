@@ -4,7 +4,7 @@
 
 Category: Documents: PDF, OCR, DOCX, audio to Markdown. Verified 2026-11-27. Live endpoint base: <https://mpp-docs.fmf-x402.workers.dev>. MCP server: `https://mpp-docs.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Pay-per-call document conversion for AI agents: PDF to Markdown/text, PDF info/split/merge, DOCX/XLSX/CSV/HTML conversion, image OCR, Markdown to PDF, speech-to-text, voice memo to document, meeting notes, RAG chunking and JSON Schema validation. No account, no API key: pay per call with MPP on Tempo (USDC.e or pathUSD). Docs: https://mpp-docs.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://mpp-docs.fmf-x402.workers.dev/llms.txt and https://mpp-docs.fmf-x402.workers.dev/openapi.json. MCP (Streamable HTTP): https://mpp-docs.fmf-x402.workers.dev/mcp. Fleet of sister servi
+**What it does:** Pay-per-call document conversion for AI agents: PDF to Markdown/text, PDF info/split/merge, DOCX/XLSX/CSV/HTML conversion, image OCR, Markdown to PDF, speech-to-text, voice memo to document, meeting notes, RAG chunking and JSON Schema validation. No account, no API key: pay per call with MPP on Tempo (USDC.e or pathUSD). Docs: https://mpp-docs.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://mpp-docs.fmf-x402.workers.dev/llms.txt and https://mpp-docs.fmf-x402.workers.dev/openapi.json. MCP (Streamable HTTP): https://mpp-docs.fmf-x402.workers.dev/mcp. Fleet of sister…
 
 ## Comparison table
 

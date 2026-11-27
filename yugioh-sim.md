@@ -4,7 +4,7 @@
 
 Category: Yu-Gi-Oh! simulator. Verified 2026-11-27. Live endpoint base: <https://yugioh-sim.fmf-x402.workers.dev>. MCP server: `https://yugioh-sim.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Yu-Gi-Oh Sim: a Yu-Gi-Oh! simulator inside your AI (MCP server + pay-per-call API). Seeded goldfish (official going-first / going-second draw rules), exact draw/combo odds (starter + extender, brick rate), exact hand-trap odds, plus a FREE deck check for TCG/OCG/GOAT banlists (.ydk or text; 40-60 Main, 15 Extra, 15 Side, Forbidden/Limited/Semi-Limited). Paid tools from $0.001 via MPP on Tempo or x402 on Base, no account; invalid input is never charged. Docs: https://yugioh-sim.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://yugioh-sim.fmf-x402.workers.dev/llms.txt and h
+**What it does:** Yu-Gi-Oh Sim: a Yu-Gi-Oh! simulator inside your AI (MCP server + pay-per-call API). Seeded goldfish (official going-first / going-second draw rules), exact draw/combo odds (starter + extender, brick rate), exact hand-trap odds, plus a FREE deck check for TCG/OCG/GOAT banlists (.ydk or text; 40-60 Main, 15 Extra, 15 Side, Forbidden/Limited/Semi-Limited). Paid tools from $0.001 via MPP on Tempo or x402 on Base, no account; invalid input is never charged. Docs: https://yugioh-sim.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://yugioh-sim.fmf-x402.workers.dev/llms.txt and…
 
 ## Comparison table
 

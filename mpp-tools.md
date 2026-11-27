@@ -4,7 +4,7 @@
 
 Category: Utilities: DNS, RDAP, SSL, IP, email verify, geo, QR, math, tech detect, Tempo. Verified 2026-11-27. Live endpoint base: <https://mpp-tools.fmf-x402.workers.dev>. MCP server: `https://mpp-tools.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Pay-per-call utilities for AI agents: signed timestamped attestation receipts for agent sessions and transcripts (SHA-256, RFC 6962 Merkle root, drand round, Tempo block; nothing stored) plus verification, Tempo gas/fees, transaction decoder, wallet snapshot and activity score, stablecoin peg monitor from on-chain DEX quotes, QR codes (PNG/SVG, Wi-Fi, vCard, Tempo payment) and QR/barcode scanning, city geocoding, reverse geocoding and timezones (GeoNames), website technology-stack detection, high-precision math with units and symbolic algebra, DNS lookup with SPF/DMARC, reverse DNS, DNS propagation across 5 resolvers, email-auth grading (SPF/DMARC/DKIM/MTA-STS), RDAP domain WHOIS and availab
+**What it does:** Pay-per-call utilities for AI agents: signed timestamped attestation receipts for agent sessions and transcripts (SHA-256, RFC 6962 Merkle root, drand round, Tempo block; nothing stored) plus verification, Tempo gas/fees, transaction decoder, wallet snapshot and activity score, stablecoin peg monitor from on-chain DEX quotes, QR codes (PNG/SVG, Wi-Fi, vCard, Tempo payment) and QR/barcode scanning, city geocoding, reverse geocoding and timezones (GeoNames), website technology-stack detection, high-precision math with units and symbolic algebra, DNS lookup with SPF/DMARC, reverse DNS, DNS propagation across 5 resolvers, email-auth grading (SPF/DMARC/DKIM/MTA-STS), RDAP domain WHOIS and…
 
 ## Comparison table
 

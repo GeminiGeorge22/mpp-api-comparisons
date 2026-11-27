@@ -4,7 +4,7 @@
 
 Category: Web scrape, SEC, weather, FX and daily-facts data. Verified 2026-11-27. Live endpoint base: <https://mpp-agent-data.fmf-x402.workers.dev>. MCP server: `https://mpp-agent-data.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Pay-per-call web fetch/extract and public reference data for AI agents: URL to clean Markdown, article extraction, structured JSON, links and sitemaps, Wikipedia search, daily facts, safe jokes, and respectful religious calendars and public-domain scripture, plus premium HQ packs (merged multi-source briefs, multi-language on-this-day with extracts and images, month/year calendars with ICS, multi-translation Bible and Quran with context, themed faith and fun daily packs, newsletter/markdown/HTML output). Also SEC EDGAR, global weather, US alerts, ECB FX and the US Treasury yield curve. No account, no API key: pay per call with MPP on Tempo (USDC.e or pathUSD) or x402 on Base (USDC). Invalid 
+**What it does:** Pay-per-call web fetch/extract and public reference data for AI agents: URL to clean Markdown, article extraction, structured JSON, links and sitemaps, Wikipedia search, daily facts, safe jokes, and respectful religious calendars and public-domain scripture, plus premium HQ packs (merged multi-source briefs, multi-language on-this-day with extracts and images, month/year calendars with ICS, multi-translation Bible and Quran with context, themed faith and fun daily packs, newsletter/markdown/HTML output). Also SEC EDGAR, global weather, US alerts, ECB FX and the US Treasury yield curve. No account, no API key: pay per call with MPP on Tempo (USDC.e or pathUSD) or x402 on Base (USDC). Invalid…
 
 ## Comparison table
 

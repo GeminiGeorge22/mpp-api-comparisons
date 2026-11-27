@@ -4,7 +4,7 @@
 
 Category: Chess tools: mate finder, best move, openings. Verified 2026-11-27. Live endpoint base: <https://chess-sim.fmf-x402.workers.dev>. MCP server: `https://chess-sim.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Chess Sim: chess analysis inside your AI (MCP server + pay-per-call API). Forced-mate search (mate in 1-3), lightweight best-move engine, plus FREE position check (FEN/PGN validation, legal moves, check/mate/draw status, material) and opening lookup (ECO names). Paid tools from $0.001 via MPP on Tempo, no account; invalid input is never charged. Docs: https://chess-sim.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://chess-sim.fmf-x402.workers.dev/llms.txt and https://chess-sim.fmf-x402.workers.dev/openapi.json. MCP (Streamable HTTP): https://chess-sim.fmf-x402.workers.d
+**What it does:** Chess Sim: chess analysis inside your AI (MCP server + pay-per-call API). Forced-mate search (mate in 1-3), lightweight best-move engine, plus FREE position check (FEN/PGN validation, legal moves, check/mate/draw status, material) and opening lookup (ECO names). Paid tools from $0.001 via MPP on Tempo, no account; invalid input is never charged. Docs: https://chess-sim.fmf-x402.workers.dev/docs — copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://chess-sim.fmf-x402.workers.dev/llms.txt and https://chess-sim.fmf-x402.workers.dev/openapi.json. MCP (Streamable HTTP)…
 
 ## Comparison table
 

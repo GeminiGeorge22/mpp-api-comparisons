@@ -1,0 +1,330 @@
+{
+ "verified": "2026-11-27",
+ "note": "Prices and terms as read from each official URL on 2026-11-27",
+ "competitors": {
+  "openai-emb": {
+   "name": "OpenAI Embeddings API (text-embedding-3-small)",
+   "url": "https://developers.openai.com/api/docs/pricing",
+   "price": "$0.02 per 1M input tokens (text-embedding-3-small); $0.13 per 1M (text-embedding-3-large)",
+   "signup": "Yes: OpenAI account + API key",
+   "rail": "Card (prepaid/postpaid account billing)",
+   "protocol": "HTTP API",
+   "verdict": "Cheaper per token at high volume; requires account, key and card. FMF needs none."
+  },
+  "openai-stt": {
+   "name": "OpenAI transcription API (Whisper / gpt-4o-mini-transcribe)",
+   "url": "https://developers.openai.com/api/docs/pricing",
+   "price": "Whisper $0.006/min; gpt-4o-mini-transcribe $0.003/min; gpt-transcribe $0.0045/min",
+   "signup": "Yes: OpenAI account + API key",
+   "rail": "Card (account billing)",
+   "protocol": "HTTP API",
+   "verdict": "Per-minute billing behind an account; FMF is a flat per-call price with no account."
+  },
+  "voyage": {
+   "name": "Voyage AI embeddings",
+   "url": "https://docs.voyageai.com/docs/pricing",
+   "price": "voyage-4-lite $0.02 / 1M tokens; voyage-4 $0.06 / 1M tokens; first 200M tokens free per account",
+   "signup": "Yes: account + API key (usage billed to the account linked to the key)",
+   "rail": "Card (account billing)",
+   "protocol": "HTTP API",
+   "verdict": "Large free tier for account holders; agents without an account cannot call it. FMF settles per call in USDC."
+  },
+  "google-translate": {
+   "name": "Google Cloud Translation",
+   "url": "https://cloud.google.com/translate/pricing",
+   "price": "First 500,000 characters/month free ($10 monthly credit); $20.00 tier above 500,000 characters/month (per Google pricing table)",
+   "signup": "Yes: Google Cloud project + billing account",
+   "rail": "Card (Google Cloud billing)",
+   "protocol": "HTTP API",
+   "verdict": "Needs a GCP billing account; FMF translate is $0.003 per call with no account."
+  },
+  "deepgram": {
+   "name": "Deepgram Speech-to-Text",
+   "url": "https://deepgram.com/pricing",
+   "price": "Nova-3 Monolingual $0.0048/min pay-as-you-go (pre-recorded); free $200 credit on signup",
+   "signup": "Yes: Deepgram account + API key",
+   "rail": "Card (account billing)",
+   "protocol": "HTTP API",
+   "verdict": "FMF mpp-stt is Deepgram /v1/listen-compatible, flat $0.008 per call, no account."
+  },
+  "assemblyai": {
+   "name": "AssemblyAI",
+   "url": "https://www.assemblyai.com/pricing",
+   "price": "Universal-2 $0.15/hr; AssemblyAI-STT-3.7 $0.21/hr (pay as you go)",
+   "signup": "Yes: account (no credit card required to start)",
+   "rail": "Card (account billing)",
+   "protocol": "HTTP API",
+   "verdict": "Per-hour pricing behind an account; FMF is per call with crypto settlement."
+  },
+  "mathpix": {
+   "name": "Mathpix OCR API",
+   "url": "https://mathpix.com/pricing",
+   "price": "OCR API pay as you go from $0.002/image",
+   "signup": "Yes: Mathpix account + API key",
+   "rail": "Card",
+   "protocol": "HTTP API",
+   "verdict": "Strong math/LaTeX OCR; account required. FMF image OCR is $0.004 per call, no account."
+  },
+  "firecrawl": {
+   "name": "Firecrawl",
+   "url": "https://www.firecrawl.dev/pricing",
+   "price": "Free 1,000 credits/month; Hobby $19/month (5,000 credits); Standard $99/month (100,000 credits); 1 credit = 1 page scrape",
+   "signup": "Yes: account + API key (free tier, no credit card)",
+   "rail": "Card (monthly subscription)",
+   "protocol": "HTTP API + SDKs",
+   "verdict": "Subscription plans; FMF is pay-per-call with no plan or key."
+  },
+  "jina": {
+   "name": "Jina Reader API",
+   "url": "https://jina.ai/reader/",
+   "price": "Free with rate limits; API key raises limits; every new key gets 10M free tokens, then token-based pricing",
+   "signup": "Optional API key (required for higher rate limits)",
+   "rail": "Card (token top-up)",
+   "protocol": "HTTP API",
+   "verdict": "Free tier is rate-limited per IP; FMF has no key and pays per call so limits do not depend on an account."
+  },
+  "screenshotone": {
+   "name": "ScreenshotOne",
+   "url": "https://screenshotone.com/pricing/",
+   "price": "100 free screenshots; Basic $17/month (2,000 screenshots, $0.009 per extra)",
+   "signup": "Yes: account (no credit card for free tier)",
+   "rail": "Card (monthly subscription)",
+   "protocol": "HTTP API",
+   "verdict": "Monthly plan; FMF screenshot is $0.005 per call with no plan."
+  },
+  "browserless": {
+   "name": "Browserless",
+   "url": "https://www.browserless.io/pricing",
+   "price": "Plans include 20k units/month with $0.0020 per unit overages (lower overage on larger plans)",
+   "signup": "Yes: account + API token",
+   "rail": "Card (subscription)",
+   "protocol": "HTTP/WebSocket API",
+   "verdict": "Full headless-browser platform; FMF is a single paid call for screenshot/render/PDF."
+  },
+  "ipinfo": {
+   "name": "IPinfo",
+   "url": "https://ipinfo.io/pricing",
+   "price": "IPinfo Lite $0/month (country-level + ASN); Core $26/month; overages from $0.000342/request",
+   "signup": "Yes: account + token (Lite: no credit card)",
+   "rail": "Card (subscription)",
+   "protocol": "HTTP API",
+   "verdict": "Cheapest at volume with an account; FMF ipinfo routes are $0.0008 per call with no token."
+  },
+  "zerobounce": {
+   "name": "ZeroBounce email validation",
+   "url": "https://www.zerobounce.net/email-validation-pricing",
+   "price": "Pay as you go from $39 for 2,000 validations (minimum purchase); 100 free monthly verifications with a business domain",
+   "signup": "Yes: account",
+   "rail": "Card",
+   "protocol": "HTTP API",
+   "verdict": "$39 minimum purchase; FMF email/verify is $0.002 per single call."
+  },
+  "wappalyzer": {
+   "name": "Wappalyzer",
+   "url": "https://www.wappalyzer.com/pricing/",
+   "price": "Free account: 50 technology lookups/month; Pro $250/month",
+   "signup": "Yes: account",
+   "rail": "Card (subscription)",
+   "protocol": "HTTP API + extension",
+   "verdict": "$250/month for API volume; FMF tech/detect is $0.003 per call."
+  },
+  "geonames": {
+   "name": "GeoNames web services",
+   "url": "https://www.geonames.org/export/web-services.html",
+   "price": "Free service with limits (e.g. 30 km radius / 500 maxRows); premium service for higher limits",
+   "signup": "Yes: free account (username) required",
+   "rail": "Free / premium contract",
+   "protocol": "HTTP API",
+   "verdict": "Free but needs a registered username; FMF geo routes need no account."
+  },
+  "numverify": {
+   "name": "numverify (apilayer)",
+   "url": "https://numverify.com/product",
+   "price": "Free plan 100 requests/month; Standard plan $479.88 billed annually",
+   "signup": "Yes: account + API key",
+   "rail": "Card (subscription)",
+   "protocol": "HTTP API",
+   "verdict": "Annual plans; FMF phone/validate is $0.001 per call, batch of 100."
+  },
+  "twilio-lookup": {
+   "name": "Twilio Lookup",
+   "url": "https://www.twilio.com/en-us/user-authentication-identity/pricing/lookup",
+   "price": "Formatting and validation free; caller name $0.01/request; identity match $0.1/request",
+   "signup": "Yes: Twilio account",
+   "rail": "Card (account billing)",
+   "protocol": "HTTP API",
+   "verdict": "Free basic validation but only with a Twilio account; FMF needs none."
+  },
+  "abstract-phone": {
+   "name": "Abstract Phone Validation API",
+   "url": "https://www.abstractapi.com/api/phone-validation-api",
+   "price": "Free API key to start (no credit card required); paid tiers listed on site",
+   "signup": "Yes: API key",
+   "rail": "Card (subscription)",
+   "protocol": "HTTP API",
+   "verdict": "Key required; FMF needs none."
+  },
+  "openweather": {
+   "name": "OpenWeather API",
+   "url": "https://openweathermap.org/price",
+   "price": "First 1,000 API calls per day free; paid plans for more",
+   "signup": "Yes: account + API key",
+   "rail": "Card (subscription)",
+   "protocol": "HTTP API",
+   "verdict": "FMF mpp-compat exposes OpenWeather-compatible routes with no key."
+  },
+  "mapbox": {
+   "name": "Mapbox Temporary Geocoding API",
+   "url": "https://www.mapbox.com/pricing",
+   "price": "Up to 100,000 requests/month free; $0.75 per 1,000 for 100,001-500,000",
+   "signup": "Yes: account + access token",
+   "rail": "Card (account billing)",
+   "protocol": "HTTP API",
+   "verdict": "Cheaper at volume with an account; FMF Mapbox-compatible geocoding is $0.001 per call without one."
+  },
+  "exchangerate": {
+   "name": "ExchangeRate-API",
+   "url": "https://www.exchangerate-api.com/",
+   "price": "Free plan (no credit card); Pro $10/month",
+   "signup": "Yes: account + API key",
+   "rail": "Card (subscription)",
+   "protocol": "HTTP API",
+   "verdict": "Key required; FMF fx/rates is $0.001 per call."
+  },
+  "etherscan": {
+   "name": "Etherscan API",
+   "url": "https://etherscan.io/apis",
+   "price": "Free $0 (3 calls/sec, up to 100,000 calls/day, selected chains); Lite $49/month; Standard $199/month",
+   "signup": "Yes: account + API key",
+   "rail": "Card (subscription)",
+   "protocol": "HTTP API",
+   "verdict": "Raw explorer data behind a key; FMF returns decoded, agent-ready JSON per call."
+  },
+  "alchemy": {
+   "name": "Alchemy",
+   "url": "https://www.alchemy.com/pricing",
+   "price": "Pay as you go $0.52 per 1M compute units",
+   "signup": "Yes: account + API key",
+   "rail": "Card (account billing)",
+   "protocol": "JSON-RPC / HTTP API",
+   "verdict": "Node access, not decoded answers; FMF returns the answer in one paid call."
+  },
+  "koinly": {
+   "name": "Koinly",
+   "url": "https://koinly.io/pricing/",
+   "price": "Free until you need a report; Newbie $49 per tax year (100 transactions); Hodler $99; up to $199 per tax year (10,000 transactions)",
+   "signup": "Yes: account",
+   "rail": "Card or crypto (BTC, ETH, DAI, USDC), per tax year",
+   "protocol": "Web app (no pay-per-call API)",
+   "verdict": "Consumer web app billed per tax year; FMF computes gains/8949/Schedule 3 in one API call from $0.01."
+  },
+  "osv": {
+   "name": "OSV.dev API (Google open source)",
+   "url": "https://google.github.io/osv.dev/api/",
+   "price": "Free; docs state \"Currently there are no limits on the API\"",
+   "signup": "No",
+   "rail": "Free",
+   "protocol": "HTTP API",
+   "verdict": "Free raw data source; FMF adds batch/manifest scanning with one payment and an MCP tool."
+  },
+  "snyk": {
+   "name": "Snyk",
+   "url": "https://snyk.io/plans/",
+   "price": "Free $0/month (limited tests, e.g. 200 open source tests); Team from $25/month",
+   "signup": "Yes: account",
+   "rail": "Card (subscription)",
+   "protocol": "CLI + web + API (paid plans)",
+   "verdict": "Platform with seats; FMF is one paid call per check."
+  },
+  "socket": {
+   "name": "Socket.dev",
+   "url": "https://socket.dev/pricing",
+   "price": "Free $0 tier; Team $25 per dev seat/month",
+   "signup": "Yes: account",
+   "rail": "Card (per seat)",
+   "protocol": "GitHub app + CLI + API",
+   "verdict": "Per-seat; FMF Package Check is $0.005 per call with no seat."
+  },
+  "crossref": {
+   "name": "Crossref REST API",
+   "url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+   "price": "Free; \"polite pool\" by adding mailto= to requests",
+   "signup": "No (email recommended for polite pool)",
+   "rail": "Free",
+   "protocol": "HTTP API",
+   "verdict": "Free raw source; FMF wraps search + DOI lookup as paid MCP/HTTP tools with stable JSON."
+  },
+  "semanticscholar": {
+   "name": "Semantic Scholar API",
+   "url": "https://www.semanticscholar.org/product/api",
+   "price": "Free; unauthenticated traffic shares 1,000 req/sec across all users; API key intro limit 1 RPS",
+   "signup": "Optional API key (emailed on request)",
+   "rail": "Free",
+   "protocol": "HTTP API",
+   "verdict": "Free but shared limits; FMF is pay-per-call."
+  },
+  "openfda": {
+   "name": "openFDA",
+   "url": "https://open.fda.gov/apis/authentication/",
+   "price": "Free; no key: 240 req/min and 1,000 req/day per IP; free key: 120,000 req/day",
+   "signup": "Free API key for higher limits",
+   "rail": "Free",
+   "protocol": "HTTP API",
+   "verdict": "Free with daily IP caps; FMF drugs/recalls routes are $0.003 per call."
+  },
+  "openfoodfacts": {
+   "name": "Open Food Facts API",
+   "url": "https://openfoodfacts.github.io/openfoodfacts-server/api/",
+   "price": "Free; rate limits 15 req/min/IP (product reads), 10 req/min/IP (search)",
+   "signup": "No",
+   "rail": "Free",
+   "protocol": "HTTP API",
+   "verdict": "Free but tight per-IP limits; FMF food-facts combines USDA + Open Food Facts per call."
+  },
+  "stockfish": {
+   "name": "Stockfish (self-hosted engine)",
+   "url": "https://stockfishchess.org/",
+   "price": "Free, open-source (GPLv3); you host and run it",
+   "signup": "No",
+   "rail": "Free (self-host)",
+   "protocol": "UCI engine binary (no hosted API)",
+   "verdict": "Best raw engine but needs hosting; FMF Chess Sim is a hosted MCP tool."
+  },
+  "scryfall": {
+   "name": "Scryfall API",
+   "url": "https://scryfall.com/docs/api",
+   "price": "Card data free of charge; rate limits apply",
+   "signup": "No",
+   "rail": "Free",
+   "protocol": "HTTP API",
+   "verdict": "Card data, not simulation; FMF MTG Sim does goldfish/mulligan/legality math."
+  },
+  "ygoprodeck": {
+   "name": "YGOPRODeck API",
+   "url": "https://ygoprodeck.com/api-guide/",
+   "price": "Free; rate limit 20 requests per second (1-hour block if exceeded)",
+   "signup": "No",
+   "rail": "Free",
+   "protocol": "HTTP API",
+   "verdict": "Card data, not combo/hand-trap odds; FMF Yu-Gi-Oh Sim adds the math."
+  },
+  "erank": {
+   "name": "eRank (Etsy seller tool)",
+   "url": "https://erank.com/pricing",
+   "price": "Free $0; Basic $5.99/month; higher tiers to $29.99/month",
+   "signup": "Yes: account",
+   "rail": "Card (subscription)",
+   "protocol": "Web app",
+   "verdict": "Human dashboard; FMF Etsy Movers is one machine call."
+  },
+  "diy": {
+   "name": "Do it yourself (in-house script or open-source library)",
+   "url": "",
+   "price": "No per-call fee; you write, host and maintain it",
+   "signup": "N/A",
+   "rail": "N/A",
+   "protocol": "Your code",
+   "verdict": "FMF gives the same check as a hosted, paid, versioned endpoint an agent can call immediately."
+  }
+ }
+}

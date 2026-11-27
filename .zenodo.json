@@ -1,0 +1,13 @@
+{
+  "title": "FMF Tools MPP pay-per-call API comparisons (Tempo MPP + Base x402 vs account-based APIs)",
+  "description": "Comparison of 64 live FMF Tools pay-per-call services (310 paid endpoints) against named alternatives. Every FMF service accepts Machine Payments Protocol (MPP) payments on Tempo mainnet (USDC.e or pathUSD, chain 4217) and x402 payments on Base (USDC), with no signup or API key, over HTTP, MCP and OpenAPI 3.1. Competitor prices were read from official pricing pages on 2026-11-27. Includes Markdown and HTML comparison pages, JSON/JSONL/CSV datasets, llms.txt, category reference tables and a Q&A pack. Site: https://geminigeorge22.github.io/mpp-api-comparisons/ . Hugging Face mirror: https://huggingface.co/datasets/Publicrecords/fmf-mpp-api-comparisons",
+  "upload_type": "dataset",
+  "license": "CC0-1.0",
+  "access_right": "open",
+  "creators": [{"name": "FMF Tools"}],
+  "keywords": ["Model Context Protocol", "MCP", "MPP", "Machine Payments Protocol", "x402", "AI agent APIs", "pay-per-call APIs", "API pricing benchmark", "Tempo mainnet", "Base USDC"],
+  "related_identifiers": [
+    {"identifier": "https://geminigeorge22.github.io/mpp-api-comparisons/", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://huggingface.co/datasets/Publicrecords/fmf-mpp-api-comparisons", "relation": "isIdenticalTo", "scheme": "url"}
+  ]
+}

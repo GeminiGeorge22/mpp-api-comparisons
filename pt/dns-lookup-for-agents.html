@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DNS JSON para um agente, sem token da Apify</title>
+<meta name="description" content="FMF Tools comparison, prices read 2026-12-01. Disclosure: FMF Tools sells these APIs.">
+<style>
+:root { font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; color: #111; }
+body { max-width: 52rem; margin: 1.5rem auto; padding: 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.5rem; vertical-align: top; }
+th { background: #f4f4f4; text-align: left; }
+pre { background: #f6f6f6; padding: 0.8rem; overflow-x: auto; }
+code { font-family: ui-monospace, monospace; }
+a { color: #0b57d0; }
+.meta { color: #444; font-size: 0.9rem; }
+footer { margin-top: 2rem; border-top: 1px solid #ddd; padding-top: 1rem; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>DNS JSON para um agente, sem token da Apify</h1>
+<p>Resolvers públicos são de graça (Cloudflare 1.1.1.1, Google Public DNS — docs oficiais lidas em 2026-12-01). Usa-os quando só precisas de resolver um nome.</p>
+<p>O endpoint FMF <code>https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup</code> custa <strong>US$ 0,001 por chamada</strong> (402 e OpenAPI, 2026-12-01). <code>?test=1</code> devolve um sample fixo de <code>example.com</code>, sem cobrança.</p>
+<p>O Actor Apify <code>publicrecords/dns-lookup</code> está <strong>a partir de US$ 0,56 / 1.000 domínios</strong> (https://apify.com/publicrecords/dns-lookup, mesma data). É mais barato por domínio no preço &quot;from&quot; e serve listas grandes. <strong>Também é nosso (publicrecords).</strong> Se já tens conta Apify, usa o Actor para volume. WhoisXML tem API paga; a tabela oficial de preços não era legível hoje, por isso não citamos valores.</p>
+<pre><code>curl -sS &#x27;https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup?test=1&#x27;</code></pre>
+<p>MCP: <code>https://mpp-tools.fmf-x402.workers.dev/mcp</code>. FMF Tools.</p>
+<footer>
+<p class="meta">Prices read 2026-12-01 (America/Toronto). Disclosure: FMF Tools sells these APIs. Sources: <a href="../sources/competitors-2026-12-01.json">competitors-2026-12-01.json</a> (path is <code>sources/competitors-2026-12-01.json</code> at repo root).</p>
+<p><a href="../index.html">Comparison index</a> · <a href="https://tools.fmf-x402.workers.dev/">FMF Tools hub</a> · <a href="https://github.com/GeminiGeorge22/mpp-api-comparisons">GitHub</a></p>
+</footer>
+</body>
+</html>

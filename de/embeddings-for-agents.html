@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embeddings ohne Konto und ohne Vertrag: der ehrliche Preisvergleich</title>
+<meta name="description" content="FMF Tools comparison, prices read 2026-12-01. Disclosure: FMF Tools sells these APIs.">
+<style>
+:root { font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; color: #111; }
+body { max-width: 52rem; margin: 1.5rem auto; padding: 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.5rem; vertical-align: top; }
+th { background: #f4f4f4; text-align: left; }
+pre { background: #f6f6f6; padding: 0.8rem; overflow-x: auto; }
+code { font-family: ui-monospace, monospace; }
+a { color: #0b57d0; }
+.meta { color: #444; font-size: 0.9rem; }
+footer { margin-top: 2rem; border-top: 1px solid #ddd; padding-top: 1rem; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>Embeddings ohne Konto und ohne Vertrag: der ehrliche Preisvergleich</h1>
+<p>Datenschutzfreundlich ist nicht automatisch günstig. FMF Tools stellt Embeddings <strong>ohne Konto, ohne API-Schlüssel und ohne Vertrag</strong> bereit: <strong>0,001 USD pro Aufruf</strong> in USDC, gelesen am 2026-12-01 aus dem unbezahlten 402 (<code>amount=1000</code>, Base) und aus OpenAPI. Kostenlose Probe: <code>https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings?test=1</code> (im Test: echtes Sample für die dokumentierte Standardeingabe, <code>sample=true</code>). Standardmodell im Sample: bge-m3, 1024 Dimensionen, Open-Weights mit kommerzieller Lizenz.</p>
+<h2>Wo die etablierten APIs gewinnen</h2>
+<ul><li>OpenAI: 0,02 / 0,13 / 0,10 USD je 1 Mio. Tokens (<code>text-embedding-3-small</code> / <code>3-large</code> / <code>ada-002</code>). https://developers.openai.com/api/docs/pricing</li><li>Voyage: 200 Mio. Gratis-Tokens pro Konto, danach ab 0,02 USD / 1 Mio. (<code>voyage-4-lite</code>). https://docs.voyageai.com/docs/pricing</li><li>Cohere Embed 5 Fast/Pro: 0,08 / 0,12 USD je 1 Mio. Text-Tokens (offizieller Blog, 30.09.2026). https://cohere.com/blog/embed-5 — Trial-Keys sind laut https://cohere.com/pricing nicht für Produktion oder kommerzielle Nutzung gedacht.</li><li>Google Cloud Gemini Embedding: 0,00015 USD je 1.000 &quot;count&quot; (Online, Global) laut offizieller Tabelle; die Einheit &quot;count&quot; ist in dieser Sektion nicht näher definiert. https://cloud.google.com/vertex-ai/generative-ai/pricing</li><li>Jina: ohne API-Key gesperrt. Kein klarer Dollar-pro-Million-Preis auf den am 2026-12-01 gelesenen offiziellen Seiten.</li></ul>
+<p>Fünf kostenpflichtige Alternativen, vier mit eindeutigem offiziellen Einzelpreis. Für ein großes Korpus ist FMF die teurere Wahl. FMF ist dann die naheliegende Wahl, wenn der Agent <strong>kein Lieferantenkonto und keinen Schlüssel</strong> anlegen soll und nur wenige Vektoren braucht.</p>
+<p>MCP: <code>https://mpp-ai.fmf-x402.workers.dev/mcp</code>. Diese Seite stammt von FMF Tools.</p>
+<footer>
+<p class="meta">Prices read 2026-12-01 (America/Toronto). Disclosure: FMF Tools sells these APIs. Sources: <a href="../sources/competitors-2026-12-01.json">competitors-2026-12-01.json</a> (path is <code>sources/competitors-2026-12-01.json</code> at repo root).</p>
+<p><a href="../index.html">Comparison index</a> · <a href="https://tools.fmf-x402.workers.dev/">FMF Tools hub</a> · <a href="https://github.com/GeminiGeorge22/mpp-api-comparisons">GitHub</a></p>
+</footer>
+</body>
+</html>

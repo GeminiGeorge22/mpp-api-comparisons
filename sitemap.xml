@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/</loc><lastmod>2026-11-27</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/chess-sim.html</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/controlplane-x402.html</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/cs2-sim.html</loc><lastmod>2026-11-27</lastmod></url>
@@ -10,7 +10,7 @@
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/food-facts.html</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/lorcana-sim.html</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/mpp-agent-data.html</loc><lastmod>2026-11-27</lastmod></url>
-<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/mpp-ai.html</loc><lastmod>2026-11-27</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/mpp-ai.html</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/mpp-biz.html</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/mpp-browser.html</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/mpp-chain.html</loc><lastmod>2026-11-27</lastmod></url>
@@ -20,7 +20,7 @@
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/mpp-domain.html</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/mpp-research.html</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/mpp-stt.html</loc><lastmod>2026-11-27</lastmod></url>
-<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/mpp-tools.html</loc><lastmod>2026-11-27</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/mpp-tools.html</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/mpp-utils.html</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/mpp-walletintel.html</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/mtg-sim.html</loc><lastmod>2026-11-27</lastmod></url>
@@ -129,9 +129,9 @@
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/webhook-delivery-receipt.md</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/write-read-back-checker.md</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/x402-facilitator-and-pay-to-checker.md</loc><lastmod>2026-11-27</lastmod></url>
-<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/INDEX.md</loc><lastmod>2026-11-27</lastmod></url>
-<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/llms.txt</loc><lastmod>2026-11-27</lastmod></url>
-<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/llms-full.txt</loc><lastmod>2026-11-27</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/INDEX.md</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/llms.txt</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/llms-full.txt</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/llms-comparisons.txt</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/comparisons.json</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/comparisons.jsonl</loc><lastmod>2026-11-27</lastmod></url>
@@ -148,4 +148,32 @@
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/categories/web-scraping-url-to-markdown.md</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/QA.md</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/qa.jsonl</loc><lastmod>2026-11-27</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/embeddings-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/dns-lookup-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/link-check-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/idempotency-and-payment-gates.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/sources/competitors-2026-12-01.json</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/es/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/es/dns-lookup-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/es/embeddings-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/es/link-check-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/pt/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/pt/dns-lookup-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/pt/embeddings-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/de/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/de/dns-lookup-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/de/embeddings-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/fr/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/fr/dns-lookup-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/fr/embeddings-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/ja/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/ja/dns-lookup-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/ja/embeddings-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/zh/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/zh/dns-lookup-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/zh/embeddings-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/tr/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/tr/dns-lookup-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/tr/embeddings-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://geminigeorge22.github.io/mpp-api-comparisons/tr/link-check-for-agents.html</loc><lastmod>2026-12-01</lastmod></url>
 </urlset>

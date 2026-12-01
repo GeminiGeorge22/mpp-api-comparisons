@@ -1,16 +1,16 @@
 # FMF Tools AI: pay-per-call embeddings (5 models), rerank, similarity, classify, sentiment, summarize, language detect, keywords, PII, chat and translate (no API key, MPP + x402) vs alternatives — pay-per-call comparison (MPP + x402)
 
-**Best for / why choose FMF:** FMF Tools AI: pay-per-call embeddings (5 models), rerank, similarity, classify, sentiment, summarize, language detect, keywords, PII, chat and translate (no API key, MPP + x402): 22 pay-per-call endpoints from $0.0005 to $0.003 per call. No signup, no API key, no subscription: an agent pays per request in USDC over Tempo MPP or Base x402 and gets JSON over HTTP, MCP (Streamable HTTP) and OpenAPI 3.1.
+**Best for / why choose FMF:** FMF Tools AI: pay-per-call embeddings (5 models), rerank, similarity, classify, sentiment, summarize, language detect, keywords, PII, chat and translate (no API key, MPP + x402): 22 pay-per-call endpoints from $0.001 to $0.003 per call. No signup, no API key, no subscription: an agent pays per request in USDC over Tempo MPP or Base x402 and gets JSON over HTTP, MCP (Streamable HTTP) and OpenAPI 3.1.
 
-Category: AI: embeddings, rerank, translate, chat, NLP. Verified 2026-11-27. Live endpoint base: <https://mpp-ai.fmf-x402.workers.dev>. MCP server: `https://mpp-ai.fmf-x402.workers.dev/mcp`.
+Category: AI: embeddings, rerank, translate, chat, NLP. Verified 2026-11-27; FMF route prices updated 2026-12-01 from live x402. Live endpoint base: <https://mpp-ai.fmf-x402.workers.dev>. MCP server: `https://mpp-ai.fmf-x402.workers.dev/mcp`.
 
-**What it does:** Pay-per-call AI primitives for agents: chat completions with small open models (Gemma 4 26B-A4B, Granite 4 Micro, gpt-oss-20b), machine translation (100 languages), multilingual and English embeddings (bge-m3, bge-small/base/large, qwen3-embedding), cross-encoder reranking, semantic similarity, zero-shot classification, sentiment, summarization, language detection, keyword extraction and PII/secret redaction. Most routes $0.0005, each with a free ?sample=1. Open models with commercial-use licences (Apache-2.0, MIT). No account or API key: pay per call with MPP on Tempo (USDC.e or pathUSD). Invalid input, a failed model call or the daily capacity limit returns 402 and is not charged. Docs…
+**What it does:** Pay-per-call AI primitives for agents: chat completions with small open models (Gemma 4 26B-A4B, Granite 4 Micro, gpt-oss-20b), machine translation (100 languages), multilingual and English embeddings (bge-m3, bge-small/base/large, qwen3-embedding), cross-encoder reranking, semantic similarity, zero-shot classification, sentiment, summarization, language detection, keyword extraction and PII/secret redaction. Most routes $0.001, each with a free ?sample=1. Open models with commercial-use licences (Apache-2.0, MIT). No account or API key: pay per call with MPP on Tempo (USDC.e or pathUSD). Invalid input, a failed model call or the daily capacity limit returns 402 and is not charged. Docs…
 
 ## Comparison table
 
 | Provider / Service | Price per call | Signup / API key required? | Payment rail | Protocol | Key edge / verdict |
 |---|---|---|---|---|---|
-| **[FMF Tools — mpp-ai](https://mpp-ai.fmf-x402.workers.dev/docs)** | $0.0005–$0.003 per call | **No** (no account, no key, no card) | Tempo MPP (USDC) + Base x402 (USDC) | HTTP + [MCP](https://mpp-ai.fmf-x402.workers.dev/mcp) + [OpenAPI 3.1](https://mpp-ai.fmf-x402.workers.dev/openapi.json) | Agent pays per request and gets JSON; nothing to sign up for. |
+| **[FMF Tools — mpp-ai](https://mpp-ai.fmf-x402.workers.dev/docs)** | $0.001–$0.003 per call | **No** (no account, no key, no card) | Tempo MPP (USDC) + Base x402 (USDC) | HTTP + [MCP](https://mpp-ai.fmf-x402.workers.dev/mcp) + [OpenAPI 3.1](https://mpp-ai.fmf-x402.workers.dev/openapi.json) | Agent pays per request and gets JSON; nothing to sign up for. |
 | [OpenAI Embeddings API (text-embedding-3-small)](https://developers.openai.com/api/docs/pricing) | $0.02 per 1M input tokens (text-embedding-3-small); $0.13 per 1M (text-embedding-3-large) | Yes: OpenAI account + API key | Card (prepaid/postpaid account billing) | HTTP API | Cheaper per token at high volume; requires account, key and card. FMF needs none. |
 | [Voyage AI embeddings](https://docs.voyageai.com/docs/pricing) | voyage-4-lite $0.02 / 1M tokens; voyage-4 $0.06 / 1M tokens; first 200M tokens free per account | Yes: account + API key (usage billed to the account linked to the key) | Card (account billing) | HTTP API | Large free tier for account holders; agents without an account cannot call it. FMF settles per call in USDC. |
 | [Google Cloud Translation](https://cloud.google.com/translate/pricing) | First 500,000 characters/month free ($10 monthly credit); $20.00 tier above 500,000 characters/month (per Google pricing table) | Yes: Google Cloud project + billing account | Card (Google Cloud billing) | HTTP API | Needs a GCP billing account; FMF translate is $0.003 per call with no account. |
@@ -49,19 +49,19 @@ MCP client config (Streamable HTTP; `tools/list` is free, `tools/call` is paid):
 |---|---|---|---|---|---|
 | POST | [/mpp/chat](https://mpp-ai.fmf-x402.workers.dev/mpp/chat) | $0.002 | yes | yes | Chat completion (small open models) |
 | POST | [/mpp/translate](https://mpp-ai.fmf-x402.workers.dev/mpp/translate) | $0.003 | yes | yes | Translate text (100 languages) |
-| POST | [/mpp/embeddings](https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings) | $0.0005 | yes | yes | Text embeddings (multilingual) |
+| POST | [/mpp/embeddings](https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings) | $0.001 | yes | yes | Text embeddings (multilingual) |
 | POST | [/mpp/rerank](https://mpp-ai.fmf-x402.workers.dev/mpp/rerank) | $0.001 | yes | yes | Rerank documents for a query |
-| POST | [/mpp/embeddings/bge-small](https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings/bge-small) | $0.0005 | yes | yes | Text embeddings: bge-small-en-v1.5 (384 dimensions) |
-| POST | [/mpp/embeddings/bge-base](https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings/bge-base) | $0.0005 | yes | yes | Text embeddings: bge-base-en-v1.5 (768 dimensions) |
-| POST | [/mpp/embeddings/bge-large](https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings/bge-large) | $0.0005 | yes | yes | Text embeddings: bge-large-en-v1.5 (1024 dimensions) |
-| POST | [/mpp/embeddings/qwen3](https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings/qwen3) | $0.0005 | yes | yes | Text embeddings: qwen3-embedding-0.6b (1024 dimensions) |
-| POST | [/mpp/similarity](https://mpp-ai.fmf-x402.workers.dev/mpp/similarity) | $0.0005 | yes | yes | Semantic similarity: score texts against a query |
-| POST | [/mpp/classify](https://mpp-ai.fmf-x402.workers.dev/mpp/classify) | $0.0005 | yes | yes | Zero-shot text classification (your labels) |
-| POST | [/mpp/sentiment](https://mpp-ai.fmf-x402.workers.dev/mpp/sentiment) | $0.0005 | yes | yes | Sentiment analysis (positive / negative) |
+| POST | [/mpp/embeddings/bge-small](https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings/bge-small) | $0.001 | yes | yes | Text embeddings: bge-small-en-v1.5 (384 dimensions) |
+| POST | [/mpp/embeddings/bge-base](https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings/bge-base) | $0.001 | yes | yes | Text embeddings: bge-base-en-v1.5 (768 dimensions) |
+| POST | [/mpp/embeddings/bge-large](https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings/bge-large) | $0.001 | yes | yes | Text embeddings: bge-large-en-v1.5 (1024 dimensions) |
+| POST | [/mpp/embeddings/qwen3](https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings/qwen3) | $0.001 | yes | yes | Text embeddings: qwen3-embedding-0.6b (1024 dimensions) |
+| POST | [/mpp/similarity](https://mpp-ai.fmf-x402.workers.dev/mpp/similarity) | $0.001 | yes | yes | Semantic similarity: score texts against a query |
+| POST | [/mpp/classify](https://mpp-ai.fmf-x402.workers.dev/mpp/classify) | $0.001 | yes | yes | Zero-shot text classification (your labels) |
+| POST | [/mpp/sentiment](https://mpp-ai.fmf-x402.workers.dev/mpp/sentiment) | $0.001 | yes | yes | Sentiment analysis (positive / negative) |
 | POST | [/mpp/summarize](https://mpp-ai.fmf-x402.workers.dev/mpp/summarize) | $0.001 | yes | yes | Summarize text (bullet or paragraph) |
-| POST | [/mpp/language/detect](https://mpp-ai.fmf-x402.workers.dev/mpp/language/detect) | $0.0005 | yes | yes | Language detection (80+ languages) |
-| POST | [/mpp/keywords](https://mpp-ai.fmf-x402.workers.dev/mpp/keywords) | $0.0005 | yes | yes | Keyword and key-phrase extraction |
-| POST | [/mpp/pii/detect](https://mpp-ai.fmf-x402.workers.dev/mpp/pii/detect) | $0.0005 | yes | yes | Detect and redact PII and secrets in text |
+| POST | [/mpp/language/detect](https://mpp-ai.fmf-x402.workers.dev/mpp/language/detect) | $0.001 | yes | yes | Language detection (80+ languages) |
+| POST | [/mpp/keywords](https://mpp-ai.fmf-x402.workers.dev/mpp/keywords) | $0.001 | yes | yes | Keyword and key-phrase extraction |
+| POST | [/mpp/pii/detect](https://mpp-ai.fmf-x402.workers.dev/mpp/pii/detect) | $0.001 | yes | yes | Detect and redact PII and secrets in text |
 | POST | [/mpp/pro/embeddings](https://mpp-ai.fmf-x402.workers.dev/mpp/pro/embeddings) | $0.001 | yes | yes | Text embeddings (multilingual) (listed tier) |
 | POST | [/mpp/pro/embeddings/bge-small](https://mpp-ai.fmf-x402.workers.dev/mpp/pro/embeddings/bge-small) | $0.001 | yes | yes | Text embeddings: bge-small-en-v1.5 (384 dimensions) (listed tier) |
 | POST | [/mpp/pro/embeddings/bge-base](https://mpp-ai.fmf-x402.workers.dev/mpp/pro/embeddings/bge-base) | $0.001 | yes | yes | Text embeddings: bge-base-en-v1.5 (768 dimensions) (listed tier) |
@@ -89,19 +89,19 @@ MCP client config (Streamable HTTP; `tools/list` is free, `tools/call` is paid):
 - Tempo MPP (mainnet, chain id 4217): method `tempo`, intent `charge`; the live 402 offers USDC.e `0x20C000000000000000000000b9537d11c60E8b50` and pathUSD `0x20c0000000000000000000000000000000000000`. Spec: <https://mpp.dev/> · client: `npx mppx --network mainnet` (mppx 0.22.1)
 - Base x402: scheme `exact`, network `eip155:8453`, asset `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913` (USDC). Spec: <https://www.x402.org/>
 - payTo: `0xB2070a4A874E7141E551890a3642bF7B24a1a148`
-- Price parity check 2026-11-27: every x402 `amount` in /.well-known/x402 equals the OpenAPI `x-payment-info` price × 10^6 (USDC 6 decimals).
+- Price parity: on 2026-12-01, live 402 / `.well-known/x402` amounts for embeddings and the other listed AI routes were $0.001 (amount 1000). The `/openapi.json` document fetched that morning was out of date (4 paths, embeddings still $0.0005). Settlement follows the 402.
 
 ## FAQ
 
 **Do I need an API key for mpp-ai?** No. There is no account, key or subscription; each request is paid individually via Tempo MPP or Base x402.
 
-**How much does it cost?** $0.0005 to $0.003 per call in USDC. 
+**How much does it cost?** $0.001 to $0.003 per call in USDC. 
 
 **Can I use it from Claude, Cursor or another MCP client?** Yes: add `https://mpp-ai.fmf-x402.workers.dev/mcp` as a Streamable HTTP MCP server.
 
 ## Sources
 
-All competitor prices were read from the linked official pages on 2026-11-27; FMF prices were read live from https://mpp-ai.fmf-x402.workers.dev/openapi.json on 2026-11-27. Source list: https://github.com/GeminiGeorge22/mpp-api-comparisons/blob/main/sources/competitors.json
+Competitor prices on this page were first read from official pages on 2026-11-27. FMF embeddings and related route prices were updated 2026-12-01 from live 402s and https://mpp-ai.fmf-x402.workers.dev/.well-known/x402. New dated source list: https://github.com/GeminiGeorge22/mpp-api-comparisons/blob/main/sources/competitors-2026-12-01.json. FMF prices re-read 2026-12-01 from live unpaid 402s and `/.well-known/x402` (settlement amount 1000 = $0.001 USDC on Base). The host `/openapi.json` fetched the same morning listed only 4 paths and still said $0.0005 for `/mpp/embeddings`; the 402, `/pricing`, and x402 discovery all say $0.001. A focused embeddings comparison is at [embeddings-for-agents.html](https://geminigeorge22.github.io/mpp-api-comparisons/embeddings-for-agents.html).
 
 ---
 

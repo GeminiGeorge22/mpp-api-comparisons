@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>エージェント向け DNS JSON（1回 0.001 USD）と、無料リゾルバ・一括APIの使い分け</title>
+<meta name="description" content="FMF Tools comparison, prices read 2026-12-01. Disclosure: FMF Tools sells these APIs.">
+<style>
+:root { font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; color: #111; }
+body { max-width: 52rem; margin: 1.5rem auto; padding: 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.5rem; vertical-align: top; }
+th { background: #f4f4f4; text-align: left; }
+pre { background: #f6f6f6; padding: 0.8rem; overflow-x: auto; }
+code { font-family: ui-monospace, monospace; }
+a { color: #0b57d0; }
+.meta { color: #444; font-size: 0.9rem; }
+footer { margin-top: 2rem; border-top: 1px solid #ddd; padding-top: 1rem; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>エージェント向け DNS JSON（1回 0.001 USD）と、無料リゾルバ・一括APIの使い分け</h1>
+<p>名前解決だけなら Cloudflare 1.1.1.1 と Google Public DNS は無料である（公式ドキュメント、2026-12-01: https://developers.cloudflare.com/1.1.1.1/ · https://developers.google.com/speed/public-dns）。</p>
+<p>FMF の <code>https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup</code> は <strong>1回 0.001 USD</strong>（同日の 402 と OpenAPI）。<code>?test=1</code> は <code>example.com</code> の固定サンプルで、ライブ照会ではない。</p>
+<p>Apify の <code>publicrecords/dns-lookup</code> は <strong>1,000ドメインあたり 0.56 USD から</strong>（https://apify.com/publicrecords/dns-lookup）。「from」単価では FMF より安く、大量リスト向け。<strong>この Actor も publicrecords（当社側）の製品である。</strong> WhoisXML の公式料金表は本日読めなかったため、金額は記載しない。</p>
+<pre><code>curl -sS &#x27;https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup?test=1&#x27;</code></pre>
+<p>MCP: <code>https://mpp-tools.fmf-x402.workers.dev/mcp</code>。FMF Tools。</p>
+<footer>
+<p class="meta">Prices read 2026-12-01 (America/Toronto). Disclosure: FMF Tools sells these APIs. Sources: <a href="../sources/competitors-2026-12-01.json">competitors-2026-12-01.json</a> (path is <code>sources/competitors-2026-12-01.json</code> at repo root).</p>
+<p><a href="../index.html">Comparison index</a> · <a href="https://tools.fmf-x402.workers.dev/">FMF Tools hub</a> · <a href="https://github.com/GeminiGeorge22/mpp-api-comparisons">GitHub</a></p>
+</footer>
+</body>
+</html>

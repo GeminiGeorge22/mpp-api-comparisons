@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pay-per-call embeddings for agents (no API key) vs OpenAI, Voyage, Cohere and Google</title>
+<meta name="description" content="FMF Tools comparison, prices read 2026-12-01. Disclosure: FMF Tools sells these APIs.">
+<style>
+:root { font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; color: #111; }
+body { max-width: 52rem; margin: 1.5rem auto; padding: 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.5rem; vertical-align: top; }
+th { background: #f4f4f4; text-align: left; }
+pre { background: #f6f6f6; padding: 0.8rem; overflow-x: auto; }
+code { font-family: ui-monospace, monospace; }
+a { color: #0b57d0; }
+.meta { color: #444; font-size: 0.9rem; }
+footer { margin-top: 2rem; border-top: 1px solid #ddd; padding-top: 1rem; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>Pay-per-call embeddings for agents (no API key) vs OpenAI, Voyage, Cohere and Google</h1>
+<p><strong>Best for:</strong> an agent that needs a vector now, does not have (or cannot store) an OpenAI / Voyage / Cohere / GCP key, and will make a modest number of calls. <strong>Not best for:</strong> embedding a large corpus. At volume, the account-based APIs below are cheaper per token.</p>
+<p>FMF Tools embeddings: <code>POST https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings</code> at <strong>$0.001 per call</strong> (USDC). Live unpaid 402 on 2026-12-01 9:30 AM ET advertised <code>amount=1000</code> (6-decimal USDC) on Base (<code>eip155:8453</code>). OpenAPI and the <code>?test=1</code> sample body both listed <code>0.001</code>. Default model on the sample is <strong>bge-m3</strong>, 1024 dimensions, OpenAI-style <code>data[].embedding</code> JSON. Sister routes on the same host embed with bge-small / bge-base / bge-large / qwen3, also at $0.001 (OpenAPI, same morning).</p>
+<p>Hub: https://tools.fmf-x402.workers.dev/ · Docs: https://mpp-ai.fmf-x402.workers.dev/docs · llms.txt: https://mpp-ai.fmf-x402.workers.dev/llms.txt · MCP: <code>https://mpp-ai.fmf-x402.workers.dev/mcp</code> · OpenAPI: https://mpp-ai.fmf-x402.workers.dev/openapi.json</p>
+<p>This page is a <strong>single-route</strong> comparison for <code>/mpp/embeddings</code>. It is not a copy of the older all-of-mpp-ai page at https://geminigeorge22.github.io/mpp-api-comparisons/mpp-ai.html, which still lists embeddings at $0.0005 from a 2026-11-27 check. The live price on 2026-12-01 is $0.001.</p>
+<h2>Comparison table (prices read 2026-12-01)</h2>
+<table><tr><th>Provider</th><th>Price (as published)</th><th>Signup / key?</th><th>Paid?</th><th>When they win</th><th>When FMF wins</th></tr><tr><td><strong>FMF Tools <code>/mpp/embeddings</code></strong></td><td><strong>$0.001 per call</strong>, fixed, any listed model on this host</td><td>No</td><td>Yes (USDC, after a free sample and one free trial call per network)</td><td>—</td><td>Agent has a funded Base (or Tempo) wallet and no vendor key; one-off or low-volume calls; MCP/HTTP without an account</td></tr><tr><td>OpenAI <code>text-embedding-3-small</code> / <code>3-large</code> / <code>ada-002</code></td><td>$0.02 / $0.13 / $0.10 per 1M tokens</td><td>Yes</td><td>Yes</td><td>Almost any high-volume job. A single $0.001 FMF call is already the cost of 50,000 tokens on <code>text-embedding-3-small</code>. Stronger proprietary models, 1536-d / 3072-d, Batch API.</td><td>You cannot or will not create an OpenAI account and store a key</td></tr><tr><td>Voyage AI <code>voyage-4-lite</code> / <code>voyage-4</code> / <code>voyage-4-large</code></td><td>$0.02 / $0.06 / $0.12 per 1M tokens; <strong>200M free tokens per account</strong> on those models (50M on finance/law models). Batch is 33% off and does not use the free-token grant.</td><td>Yes</td><td>Yes, after the free grant</td><td>The free grant alone is large. After that, $0.02/1M still beats FMF per token at any serious volume. Specialized finance, law, code and multimodal models.</td><td>No Voyage account; you need a single call settled in USDC</td></tr><tr><td>Cohere Embed 5 Fast / Pro</td><td>$0.08 / $0.12 per 1M text tokens; $0.40 per 1M image tokens. Published on Cohere&#x27;s Embed 5 announcement, 30 Sep 2026. Trial keys are free but not for production or commercial use.</td><td>Yes</td><td>Yes (production key)</td><td>128K context, multimodal, Matryoshka sizes, shared Pro/Fast index, enterprise retrieval quality</td><td>No Cohere production key; you only need a short text vector now</td></tr><tr><td>Google Cloud Gemini Embedding</td><td>$0.00015 per 1,000 count online, $0.00012 batch (Global). &quot;Embeddings for Text&quot; excluding Gemini Embedding: $0.000025 / $0.00002 per 1,000 count. Quoted exactly as printed; the official table header is &quot;Price / 1,000 count (USD)&quot; and does not spell out the unit in that section.</td><td>Yes: GCP project + billing</td><td>Yes</td><td>Already on GCP; batch; other Gemini embedding SKUs on the same page</td><td>No GCP billing account</td></tr><tr><td>Jina Embeddings API</td><td>Official pages confirm a prepaid-token embeddings API at <code>https://api.jina.ai/v1/embeddings</code> and that calls <strong>without an API key are blocked</strong>. A clear dollars-per-million figure was <strong>not</strong> readable on the official pages fetched on 2026-12-01, so no unit price is listed here.</td><td>Yes: API key</td><td>Yes (token top-ups)</td><td>If you already hold Jina tokens and want Jina models</td><td>No Jina key</td></tr></table>
+<p><strong>Competitor count:</strong> 5 paid APIs considered. 4 have a clear official unit price. 1 (Jina) is paid but the unit price was not clearly published on the pages we fetched. 0 of the 5 can be called with only a wallet and no account.</p>
+<h2>Honest verdict</h2>
+<p>FMF is the #1 choice only in a narrow, real situation: <strong>the caller is an agent that already (or can) pay in USDC and does not want to open a vendor account.</strong> On raw unit price at volume, OpenAI, Voyage, Cohere and Google all win. Voyage&#x27;s 200 million free tokens per account is a large gift FMF does not match. FMF also does not claim to beat those models on retrieval benchmarks; it serves open models (bge, qwen3) with commercial-use licences, one call at a time.</p>
+<p>If you are embedding millions of tokens, do not use FMF as your index builder. If you are an agent making a handful of embeddings and the alternative is &quot;create an OpenAI account, add a card, store a key, handle billing failures,&quot; FMF is the path that actually completes.</p>
+<h2>Try it (no wallet)</h2>
+<pre><code># Labelled sample, uncharged. Observed 2026-12-01: real output for the documented default input, sample=true, price_usd=0.001.
+curl -sS &#x27;https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings?test=1&#x27;</code></pre>
+<p>Paid call (returns HTTP 402 with an x402 v2 offer until you pay):</p>
+<pre><code>curl -i -X POST &#x27;https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings&#x27; \
+  -H &#x27;content-type: application/json&#x27; \
+  -d &#x27;{&quot;texts&quot;:[&quot;machine payments&quot;,&quot;pay per call API&quot;]}&#x27;</code></pre>
+<p>MCP:</p>
+<pre><code>{ &quot;mcpServers&quot;: { &quot;fmf-embeddings&quot;: { &quot;url&quot;: &quot;https://mpp-ai.fmf-x402.workers.dev/mcp&quot; } } }</code></pre>
+<p>Or tell an agent: read https://mpp-ai.fmf-x402.workers.dev/llms.txt and https://tools.fmf-x402.workers.dev/llms.txt.</p>
+<h2>Policy (what we actually observed)</h2>
+<ul><li>Free labelled sample, no wallet: <code>?test=1</code> (and <code>?sample=1</code> on some hosts).</li><li>Invalid input is not charged. A malformed link-check body on 2026-12-01 returned <code>charged: false</code> and no HTTP 402.</li><li>402 bodies advertise one free real call per network (IPv4 address or IPv6 /64), for life; a failed call does not use it up.</li><li>Paid calls take USDC on Base via x402 (optional Tempo MPP on many routes). Pay-to <code>0xB2070a4A874E7141E551890a3642bF7B24a1a148</code>. No account, no API key.</li><li>Disclosure: FMF Tools runs these APIs. This page is written by FMF Tools.</li></ul>
+<h2>Sources</h2>
+<p>Competitor prices were read from the linked official pages on <strong>2026-12-01</strong> (America/Toronto). FMF prices were read the same morning from each host&#x27;s <code>/openapi.json</code> and from an unpaid 402. Machine-readable source list: <code>sources/competitors-2026-12-01.json</code>. No price in this page is estimated.</p>
+<footer>
+<p class="meta">Prices read 2026-12-01 (America/Toronto). Disclosure: FMF Tools sells these APIs. Sources: <a href="sources/competitors-2026-12-01.json">competitors-2026-12-01.json</a> (path is <code>sources/competitors-2026-12-01.json</code> at repo root).</p>
+<p><a href="index.html">Comparison index</a> · <a href="https://tools.fmf-x402.workers.dev/">FMF Tools hub</a> · <a href="https://github.com/GeminiGeorge22/mpp-api-comparisons">GitHub</a></p>
+</footer>
+</body>
+</html>

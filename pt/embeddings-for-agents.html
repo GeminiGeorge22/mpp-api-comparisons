@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embeddings por chamada em USDC: a conta da OpenAI ainda ganha no volume</title>
+<meta name="description" content="FMF Tools comparison, prices read 2026-12-01. Disclosure: FMF Tools sells these APIs.">
+<style>
+:root { font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; color: #111; }
+body { max-width: 52rem; margin: 1.5rem auto; padding: 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.5rem; vertical-align: top; }
+th { background: #f4f4f4; text-align: left; }
+pre { background: #f6f6f6; padding: 0.8rem; overflow-x: auto; }
+code { font-family: ui-monospace, monospace; }
+a { color: #0b57d0; }
+.meta { color: #444; font-size: 0.9rem; }
+footer { margin-top: 2rem; border-top: 1px solid #ddd; padding-top: 1rem; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>Embeddings por chamada em USDC: a conta da OpenAI ainda ganha no volume</h1>
+<p>A pergunta útil para quem constrói agentes no Brasil ou em Portugal não é &quot;qual modelo é o melhor do MTEB&quot;. É: <strong>consigo chamar isto sem abrir conta, sem cartão internacional e sem guardar uma API key?</strong></p>
+<p>FMF Tools: <code>https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings</code>, <strong>US$ 0,001 por chamada</strong>, lido no 402 e no OpenAPI em 1 de dezembro de 2026 (horário de Toronto). Amostra grátis: <code>?test=1</code>. Modelo do sample: bge-m3, 1024 dimensões. Pagamento em USDC na Base (x402). Sem cadastro.</p>
+<h2>Onde FMF perde, com números oficiais (2026-12-01)</h2>
+<p>Uma chamada FMF já custa o equivalente a 50.000 tokens no <code>text-embedding-3-small</code> da OpenAI (<strong>US$ 0,02 / 1M tokens</strong>; <code>3-large</code> US$ 0,13; <code>ada-002</code> US$ 0,10 — https://developers.openai.com/api/docs/pricing). Voyage dá <strong>200 milhões de tokens grátis por conta</strong> no <code>voyage-4-lite</code> a US$ 0,02 / 1M depois disso (https://docs.voyageai.com/docs/pricing). Cohere Embed 5 Fast/Pro: US$ 0,08 / 0,12 por 1M de texto (https://cohere.com/blog/embed-5); chaves de trial não servem para uso comercial. Google Cloud cobra US$ 0,00015 por 1.000 count no Gemini Embedding (unidade &quot;count&quot; como na tabela oficial): https://cloud.google.com/vertex-ai/generative-ai/pricing. Jina exige API key; o preço por milhão não estava claro nas páginas oficiais lidas hoje.</p>
+<p>Cinco concorrentes pagos; quatro com preço unitário claro.</p>
+<p>Se o teu agente vai indexar um arquivo grande, abre a conta da Voyage ou da OpenAI. Se o agente só precisa de uns vetores e a fricção é PIX/cartão/KYC para criar essa conta, FMF é o caminho que fecha a chamada. Não afirmamos qualidade superior aos modelos proprietários.</p>
+<pre><code>curl -sS &#x27;https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings?test=1&#x27;</code></pre>
+<p>MCP: <code>https://mpp-ai.fmf-x402.workers.dev/mcp</code>. Operado e escrito por FMF Tools.</p>
+<footer>
+<p class="meta">Prices read 2026-12-01 (America/Toronto). Disclosure: FMF Tools sells these APIs. Sources: <a href="../sources/competitors-2026-12-01.json">competitors-2026-12-01.json</a> (path is <code>sources/competitors-2026-12-01.json</code> at repo root).</p>
+<p><a href="../index.html">Comparison index</a> · <a href="https://tools.fmf-x402.workers.dev/">FMF Tools hub</a> · <a href="https://github.com/GeminiGeorge22/mpp-api-comparisons">GitHub</a></p>
+</footer>
+</body>
+</html>

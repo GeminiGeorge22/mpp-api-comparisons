@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batch link-check for agents at $0.01 vs doing it yourself</title>
+<meta name="description" content="FMF Tools comparison, prices read 2026-12-01. Disclosure: FMF Tools sells these APIs.">
+<style>
+:root { font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; color: #111; }
+body { max-width: 52rem; margin: 1.5rem auto; padding: 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.5rem; vertical-align: top; }
+th { background: #f4f4f4; text-align: left; }
+pre { background: #f6f6f6; padding: 0.8rem; overflow-x: auto; }
+code { font-family: ui-monospace, monospace; }
+a { color: #0b57d0; }
+.meta { color: #444; font-size: 0.9rem; }
+footer { margin-top: 2rem; border-top: 1px solid #ddd; padding-top: 1rem; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>Batch link-check for agents at $0.01 vs doing it yourself</h1>
+<p><strong>Best for:</strong> an agent that must know whether one or several http(s) URLs are actually reachable before it cites them, pays in USDC, and should not be charged for a malformed request. <strong>Not best for:</strong> crawling an entire site; this route accepts 1 to 40 URLs per call.</p>
+<p>FMF Tools Batch Link Check: <code>POST https://fmf-proof.fmf-x402.workers.dev/v1/web/link-check</code> at <strong>$0.01 per call</strong>. Live unpaid 402 on 2026-12-01 9:30 AM ET, with a correct <code>{&quot;urls&quot;:[...]}</code> body, advertised <code>amount=10000</code> (6-decimal USDC) on Base. OpenAPI listed <code>0.01</code>. <code>?test=1</code> returns a fixed uncharged sample for <code>https://example.com/</code> and <code>https://example.org/</code>.</p>
+<p>A <strong>wrong</strong> body (<code>{&quot;url&quot;:&quot;https://example.com&quot;}</code>, singular) returned HTTP 200 with <code>ok:false</code>, <code>charged:false</code>, <code>error:bad_input</code> and no 402. That is the no-charge-on-bad-input rule in practice.</p>
+<p>This route went live on 2026-11-30 (FMF-80). It is not in the 2026-11-27 comparison set.</p>
+<h2>Comparison table (2026-12-01)</h2>
+<table><tr><th>Provider</th><th>Price (as published)</th><th>Signup / key?</th><th>Paid?</th><th>When they win</th><th>When FMF wins</th></tr><tr><td><strong>FMF Tools <code>/v1/web/link-check</code></strong></td><td><strong>$0.01 per call</strong> (1–40 URLs)</td><td>No</td><td>Yes (USDC, after sample + one free trial call per network)</td><td>—</td><td>Agent needs a settled, no-key JSON check of up to 40 URLs</td></tr><tr><td>FMF Tools Soft-404 Link Classifier (sister tool, same operator)</td><td>$0.002 per call on the 2026-11-27 comparison page (that figure was <strong>not</strong> re-read from a live 402 in this pass)</td><td>No</td><td>Yes</td><td>Cheaper per call if you only need a soft-404 classification and the 2026-11-27 price still holds</td><td>You need the batch link-check route specifically</td></tr><tr><td>Self-hosted crawlers / open-source link checkers</td><td>Free software, you run it</td><td>You run infrastructure</td><td>Infra cost only</td><td>Full-site crawls, custom rules, no per-call fee</td><td>You do not want to run a crawler just to check a handful of URLs</td></tr></table>
+<p>Outside SaaS broken-link APIs (Ahrefs, commercial site auditors, and similar) are <strong>not</strong> given a dollar figure here. No official public per-call price table for those products was fetched and clearly readable on 2026-12-01, and this page will not invent one.</p>
+<p><strong>Competitor count:</strong> 2 practical alternatives described (one sister FMF tool, one self-hosted path). 0 outside vendors quoted, because their official unit prices were not in hand.</p>
+<h2>Honest verdict</h2>
+<p>$0.01 is a lot more than FMF&#x27;s $0.001 DNS or embeddings calls. If you already run a crawler, keep running it. If an agent has to verify a short list of links and should fail closed when a URL is dead, this is a paid, no-key option with a working free sample and a demonstrated no-charge path for bad input.</p>
+<h2>Try it (no wallet)</h2>
+<pre><code>curl -sS &#x27;https://fmf-proof.fmf-x402.workers.dev/v1/web/link-check?test=1&#x27;</code></pre>
+<p>Paid call (HTTP 402 until paid). The field name is <code>urls</code> (a list), not <code>url</code>:</p>
+<pre><code>curl -i -X POST &#x27;https://fmf-proof.fmf-x402.workers.dev/v1/web/link-check&#x27; \
+  -H &#x27;content-type: application/json&#x27; \
+  -d &#x27;{&quot;urls&quot;:[&quot;https://example.com/&quot;,&quot;https://example.org/&quot;]}&#x27;</code></pre>
+<h2>Policy (what we actually observed)</h2>
+<ul><li>Free labelled sample, no wallet: <code>?test=1</code> (and <code>?sample=1</code> on some hosts).</li><li>Invalid input is not charged. A malformed link-check body on 2026-12-01 returned <code>charged: false</code> and no HTTP 402.</li><li>402 bodies advertise one free real call per network (IPv4 address or IPv6 /64), for life; a failed call does not use it up.</li><li>Paid calls take USDC on Base via x402 (optional Tempo MPP on many routes). Pay-to <code>0xB2070a4A874E7141E551890a3642bF7B24a1a148</code>. No account, no API key.</li><li>Disclosure: FMF Tools runs these APIs. This page is written by FMF Tools.</li></ul>
+<h2>Sources</h2>
+<p>Competitor prices were read from the linked official pages on <strong>2026-12-01</strong> (America/Toronto). FMF prices were read the same morning from each host&#x27;s <code>/openapi.json</code> and from an unpaid 402. Machine-readable source list: <code>sources/competitors-2026-12-01.json</code>. No price in this page is estimated.</p>
+<footer>
+<p class="meta">Prices read 2026-12-01 (America/Toronto). Disclosure: FMF Tools sells these APIs. Sources: <a href="sources/competitors-2026-12-01.json">competitors-2026-12-01.json</a> (path is <code>sources/competitors-2026-12-01.json</code> at repo root).</p>
+<p><a href="index.html">Comparison index</a> · <a href="https://tools.fmf-x402.workers.dev/">FMF Tools hub</a> · <a href="https://github.com/GeminiGeorge22/mpp-api-comparisons">GitHub</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consulta DNS para agentes, a 0,001 USD, frente a resolvers libres y Apify</title>
+<meta name="description" content="FMF Tools comparison, prices read 2026-12-01. Disclosure: FMF Tools sells these APIs.">
+<style>
+:root { font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; color: #111; }
+body { max-width: 52rem; margin: 1.5rem auto; padding: 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.5rem; vertical-align: top; }
+th { background: #f4f4f4; text-align: left; }
+pre { background: #f6f6f6; padding: 0.8rem; overflow-x: auto; }
+code { font-family: ui-monospace, monospace; }
+a { color: #0b57d0; }
+.meta { color: #444; font-size: 0.9rem; }
+footer { margin-top: 2rem; border-top: 1px solid #ddd; padding-top: 1rem; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>Consulta DNS para agentes, a 0,001 USD, frente a resolvers libres y Apify</h1>
+<p>Un resolver público (Cloudflare 1.1.1.1, Google Public DNS) es <strong>gratis</strong>. Si solo necesitas resolver un nombre, úsalo. Documentación oficial leída el 2026-12-01: https://developers.cloudflare.com/1.1.1.1/ y https://developers.google.com/speed/public-dns</p>
+<p>FMF Tools entra cuando el agente necesita una respuesta JSON de pago por llamada, sin token, liquidada en USDC: <code>POST https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup</code> a <strong>0,001 USD</strong>. Precio del 402 y del OpenAPI, 2026-12-01 ~9:30 AM ET. <code>?test=1</code> devuelve una muestra fija de <code>example.com</code>, no una consulta en vivo.</p>
+<h2>El rival de volumen (y una revelación)</h2>
+<p>El Actor de Apify <code>publicrecords/dns-lookup</code> publica <strong>desde 0,56 USD / 1.000 dominios</strong> el 2026-12-01 (https://apify.com/publicrecords/dns-lookup). Eso es 0,00056 USD por dominio al precio &quot;from&quot;, más barato que FMF, y admite listas grandes. <strong>Lo operamos nosotros también (publicrecords).</strong> Si ya tienes cuenta de Apify y una lista de miles de dominios, usa el Actor.</p>
+<p>WhoisXML API vende un DNS Lookup API; su página oficial de precios no mostró una tabla usable el 2026-12-01, así que no inventamos cifras.</p>
+<pre><code>curl -sS &#x27;https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup?test=1&#x27;</code></pre>
+<p>MCP: <code>https://mpp-tools.fmf-x402.workers.dev/mcp</code>. FMF Tools escribe esta página.</p>
+<footer>
+<p class="meta">Prices read 2026-12-01 (America/Toronto). Disclosure: FMF Tools sells these APIs. Sources: <a href="../sources/competitors-2026-12-01.json">competitors-2026-12-01.json</a> (path is <code>sources/competitors-2026-12-01.json</code> at repo root).</p>
+<p><a href="../index.html">Comparison index</a> · <a href="https://tools.fmf-x402.workers.dev/">FMF Tools hub</a> · <a href="https://github.com/GeminiGeorge22/mpp-api-comparisons">GitHub</a></p>
+</footer>
+</body>
+</html>

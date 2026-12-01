@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idempotency and payment-approval gates for agents</title>
+<meta name="description" content="FMF Tools comparison, prices read 2026-12-01. Disclosure: FMF Tools sells these APIs.">
+<style>
+:root { font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; color: #111; }
+body { max-width: 52rem; margin: 1.5rem auto; padding: 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.5rem; vertical-align: top; }
+th { background: #f4f4f4; text-align: left; }
+pre { background: #f6f6f6; padding: 0.8rem; overflow-x: auto; }
+code { font-family: ui-monospace, monospace; }
+a { color: #0b57d0; }
+.meta { color: #444; font-size: 0.9rem; }
+footer { margin-top: 2rem; border-top: 1px solid #ddd; padding-top: 1rem; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>Idempotency and payment-approval gates for agents</h1>
+<p>Agents that retry a write, replay a payment, or approve a 402 need checks that a free GET cannot give them. FMF Tools sells small, no-key, pay-per-call checkers for that job. This page is about <strong>when those checkers are the right tool</strong>, and when a platform you already pay for (Stripe, your own idempotency middleware) is the better one.</p>
+<p>Existing English comparison pages, verified 2026-11-27 and <strong>not rewritten here</strong>:</p>
+<ul><li>Idempotency Replay Checker — https://geminigeorge22.github.io/mpp-api-comparisons/idempotency-replay-checker.html ($0.002/call on that page)</li><li>Write Read-Back Checker — https://geminigeorge22.github.io/mpp-api-comparisons/write-read-back-checker.html</li><li>Landed Receipt Checker — https://geminigeorge22.github.io/mpp-api-comparisons/landed-receipt-checker.html</li><li>x402 Facilitator and Pay-To Checker — https://geminigeorge22.github.io/mpp-api-comparisons/x402-facilitator-and-pay-to-checker.html</li><li>Claim Quote Checker — https://geminigeorge22.github.io/mpp-api-comparisons/claim-quote-checker.html</li></ul>
+<p>Newer payment-approval routes (<code>/wallet/risk</code> at $0.01 and <code>/pay/precheck</code> at $0.02, live 402s on 2026-12-01) are <strong>intentionally not marketed on this page</strong>. A standing FMF-90 hold keeps new walletintel marketing parked until Mark has read I5b. Live prices were recorded in <code>sources/competitors-2026-12-01.json</code> only.</p>
+<h2>Honest split</h2>
+<table><tr><th>Job</th><th>Use FMF when</th><th>Use something else when</th></tr><tr><td>&quot;Does this third-party API honour the idempotency key it advertised?&quot;</td><td>You do not operate the API. You need an outside replay check, paid per call, no vendor account.</td><td>You own the API: add idempotency in your own code. If you already charge through Stripe, use Stripe&#x27;s idempotency keys; that is part of the Stripe integration, not a $0.002 add-on.</td></tr><tr><td>&quot;Did my write actually land?&quot;</td><td>The write returned 200 or timed out and you must not resend blindly.</td><td>You can read your own database or ledger directly.</td></tr><tr><td>&quot;Is this 402 naming the facilitator and payTo I was told?&quot;</td><td>You are about to pay a stranger&#x27;s x402 offer.</td><td>You already trust the seller and have pinned the payTo yourself.</td></tr></table>
+<p>Directory MCP (includes these checkers when they are listed): <code>https://tools.fmf-x402.workers.dev/mcp</code>. Free sample: pass <code>test: true</code> or <code>?test=1</code> on a route. Do not treat a sample as a live verdict.</p>
+<p>We did not invent competitor unit prices for &quot;idempotency as a service&quot; vendors on 2026-12-01; the useful comparison is usually &quot;your own stack&quot; vs a one-call checker, not two paid SaaS price lists.</p>
+<h2>Policy (what we actually observed)</h2>
+<ul><li>Free labelled sample, no wallet: <code>?test=1</code> (and <code>?sample=1</code> on some hosts).</li><li>Invalid input is not charged. A malformed link-check body on 2026-12-01 returned <code>charged: false</code> and no HTTP 402.</li><li>402 bodies advertise one free real call per network (IPv4 address or IPv6 /64), for life; a failed call does not use it up.</li><li>Paid calls take USDC on Base via x402 (optional Tempo MPP on many routes). Pay-to <code>0xB2070a4A874E7141E551890a3642bF7B24a1a148</code>. No account, no API key.</li><li>Disclosure: FMF Tools runs these APIs. This page is written by FMF Tools.</li></ul>
+<h2>Sources</h2>
+<p>Competitor prices were read from the linked official pages on <strong>2026-12-01</strong> (America/Toronto). FMF prices were read the same morning from each host&#x27;s <code>/openapi.json</code> and from an unpaid 402. Machine-readable source list: <code>sources/competitors-2026-12-01.json</code>. No price in this page is estimated.</p>
+<footer>
+<p class="meta">Prices read 2026-12-01 (America/Toronto). Disclosure: FMF Tools sells these APIs. Sources: <a href="sources/competitors-2026-12-01.json">competitors-2026-12-01.json</a> (path is <code>sources/competitors-2026-12-01.json</code> at repo root).</p>
+<p><a href="index.html">Comparison index</a> · <a href="https://tools.fmf-x402.workers.dev/">FMF Tools hub</a> · <a href="https://github.com/GeminiGeorge22/mpp-api-comparisons">GitHub</a></p>
+</footer>
+</body>
+</html>

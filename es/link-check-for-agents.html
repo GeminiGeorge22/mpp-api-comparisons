@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comprobar hasta 40 enlaces por 0,01 USD, sin cuenta</title>
+<meta name="description" content="FMF Tools comparison, prices read 2026-12-01. Disclosure: FMF Tools sells these APIs.">
+<style>
+:root { font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; color: #111; }
+body { max-width: 52rem; margin: 1.5rem auto; padding: 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.5rem; vertical-align: top; }
+th { background: #f4f4f4; text-align: left; }
+pre { background: #f6f6f6; padding: 0.8rem; overflow-x: auto; }
+code { font-family: ui-monospace, monospace; }
+a { color: #0b57d0; }
+.meta { color: #444; font-size: 0.9rem; }
+footer { margin-top: 2rem; border-top: 1px solid #ddd; padding-top: 1rem; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>Comprobar hasta 40 enlaces por 0,01 USD, sin cuenta</h1>
+<p><code>POST https://fmf-proof.fmf-x402.workers.dev/v1/web/link-check</code> cuesta <strong>0,01 USD por llamada</strong> (1 a 40 URLs). 402 e OpenAPI del 2026-12-01. <code>?test=1</code> devuelve una muestra fija. Un cuerpo mal formado (<code>url</code> en singular) respondió <code>charged: false</code> y no cobró.</p>
+<p>0,01 USD es caro frente a las rutas FMF de 0,001. Si ya crawleas el sitio, no lo necesitas. No cotizamos auditorías SaaS ajenas: el 2026-12-01 no leímos una tabla oficial de precio por llamada claramente publicada. El clasificador soft-404 hermano estaba a 0,002 USD en la comparativa del 2026-11-27 (no reconfirmado hoy con un 402).</p>
+<pre><code>curl -sS &#x27;https://fmf-proof.fmf-x402.workers.dev/v1/web/link-check?test=1&#x27;
+curl -i -X POST &#x27;https://fmf-proof.fmf-x402.workers.dev/v1/web/link-check&#x27; \
+  -H &#x27;content-type: application/json&#x27; \
+  -d &#x27;{&quot;urls&quot;:[&quot;https://example.com/&quot;]}&#x27;</code></pre>
+<p>FMF Tools.</p>
+<footer>
+<p class="meta">Prices read 2026-12-01 (America/Toronto). Disclosure: FMF Tools sells these APIs. Sources: <a href="../sources/competitors-2026-12-01.json">competitors-2026-12-01.json</a> (path is <code>sources/competitors-2026-12-01.json</code> at repo root).</p>
+<p><a href="../index.html">Comparison index</a> · <a href="https://tools.fmf-x402.workers.dev/">FMF Tools hub</a> · <a href="https://github.com/GeminiGeorge22/mpp-api-comparisons">GitHub</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DNS lookup for agents at $0.001 / call vs Apify and free public resolvers</title>
+<meta name="description" content="FMF Tools comparison, prices read 2026-12-01. Disclosure: FMF Tools sells these APIs.">
+<style>
+:root { font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; color: #111; }
+body { max-width: 52rem; margin: 1.5rem auto; padding: 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.5rem; vertical-align: top; }
+th { background: #f4f4f4; text-align: left; }
+pre { background: #f6f6f6; padding: 0.8rem; overflow-x: auto; }
+code { font-family: ui-monospace, monospace; }
+a { color: #0b57d0; }
+.meta { color: #444; font-size: 0.9rem; }
+footer { margin-top: 2rem; border-top: 1px solid #ddd; padding-top: 1rem; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>DNS lookup for agents at $0.001 / call vs Apify and free public resolvers</h1>
+<p><strong>Best for:</strong> an agent that needs a packed JSON DNS answer (A/AAAA/MX/NS/TXT/CNAME/CAA, plus related email-auth routes on the same host) for one domain, paid in USDC, with no API token. <strong>Not best for:</strong> resolving millions of names, or bulk lists of thousands of domains in one job.</p>
+<p>FMF Tools DNS lookup: <code>POST https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup</code> at <strong>$0.001 per call</strong>. Live unpaid 402 on 2026-12-01 9:30 AM ET advertised <code>amount=1000</code> (6-decimal USDC) on Base. OpenAPI listed the same price. <code>?test=1</code> returns a <strong>fixed built-in sample</strong> for <code>example.com</code> (<code>sample=true</code>, <code>charged=false</code>, <code>resolver=fixed-sample</code>), not a live lookup.</p>
+<p>This page covers <strong>only</strong> <code>/mpp/dns/lookup</code>. It is not a reprint of https://geminigeorge22.github.io/mpp-api-comparisons/mpp-tools.html, which still lists this route at $0.0005 from 2026-11-27. The live price on 2026-12-01 is $0.001.</p>
+<p>Docs: https://mpp-tools.fmf-x402.workers.dev/docs · llms.txt: https://mpp-tools.fmf-x402.workers.dev/llms.txt · MCP: <code>https://mpp-tools.fmf-x402.workers.dev/mcp</code> · OpenAPI: https://mpp-tools.fmf-x402.workers.dev/openapi.json · Hub: https://tools.fmf-x402.workers.dev/</p>
+<h2>Comparison table (prices read 2026-12-01)</h2>
+<table><tr><th>Provider</th><th>Price (as published)</th><th>Signup / key?</th><th>Paid?</th><th>When they win</th><th>When FMF wins</th></tr><tr><td><strong>FMF Tools <code>/mpp/dns/lookup</code></strong></td><td><strong>$0.001 per call</strong></td><td>No</td><td>Yes (USDC, after sample + one free trial call per network)</td><td>—</td><td>One (or a few) domain lookups from an agent wallet; HTTP + MCP; no token to store</td></tr><tr><td>Apify Actor <code>publicrecords/dns-lookup</code></td><td><strong>from $0.56 / 1,000 domains looked up</strong> (page also says the price gets lower on higher Apify plans)</td><td>Yes: Apify account + token (or OAuth for hosted MCP)</td><td>Yes</td><td>Bulk lists. At the published &quot;from&quot; rate this is $0.00056/domain, below FMF&#x27;s $0.001, and one run can take thousands of domains. SPF/DMARC and email-provider fields are included. <strong>Disclosure: this Actor is also published by publicrecords, the same operator family as FMF Tools.</strong></td><td>You do not have an Apify account and only need one domain now</td></tr><tr><td>Cloudflare 1.1.1.1</td><td>Free public recursive resolver</td><td>No</td><td>No</td><td>Any ordinary DNS resolution with no JSON product, no invoice, no MCP</td><td>You want a pay-per-call JSON/MCP API with a 402 challenge an agent can settle</td></tr><tr><td>Google Public DNS</td><td>Free public recursive resolver</td><td>No</td><td>No</td><td>Same as 1.1.1.1</td><td>Same as above</td></tr><tr><td>WhoisXML API DNS Lookup API</td><td>Official product page exists; the official pricing page fetched on 2026-12-01 rendered <strong>no usable price table</strong>, so no figure is quoted</td><td>Yes</td><td>Yes (product is sold)</td><td>Likely volume contracts — but we will not invent the numbers</td><td>When you need a wallet-settled call and a published per-call USDC price</td></tr></table>
+<p><strong>Competitor count:</strong> 4 considered. 1 with a clear official unit price (Apify). 2 free public resolvers. 1 paid API whose official price table was not readable today.</p>
+<h2>Honest verdict</h2>
+<p>Free public resolvers win if all you need is to resolve a name. The Apify Actor wins on <strong>bulk</strong> price and batch size, and we say so even though we also operate that Actor. FMF wins when the caller is an agent that should not hold an Apify token and only needs one packed lookup, paid per call in USDC, with a free <code>?test=1</code> sample and no charge on bad input.</p>
+<p>Related routes on the same host (also $0.001 on 2026-12-01 OpenAPI, not re-priced individually here beyond that file): <code>/mpp/dns/reverse</code>, <code>/mpp/dns/propagation</code>, <code>/mpp/dns/email-auth</code>.</p>
+<h2>Try it (no wallet)</h2>
+<pre><code>curl -sS &#x27;https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup?test=1&#x27;</code></pre>
+<p>Paid call (HTTP 402 until paid):</p>
+<pre><code>curl -i -X POST &#x27;https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup&#x27; \
+  -H &#x27;content-type: application/json&#x27; \
+  -d &#x27;{&quot;domain&quot;:&quot;example.com&quot;}&#x27;</code></pre>
+<p>MCP:</p>
+<pre><code>{ &quot;mcpServers&quot;: { &quot;fmf-dns&quot;: { &quot;url&quot;: &quot;https://mpp-tools.fmf-x402.workers.dev/mcp&quot; } } }</code></pre>
+<h2>Policy (what we actually observed)</h2>
+<ul><li>Free labelled sample, no wallet: <code>?test=1</code> (and <code>?sample=1</code> on some hosts).</li><li>Invalid input is not charged. A malformed link-check body on 2026-12-01 returned <code>charged: false</code> and no HTTP 402.</li><li>402 bodies advertise one free real call per network (IPv4 address or IPv6 /64), for life; a failed call does not use it up.</li><li>Paid calls take USDC on Base via x402 (optional Tempo MPP on many routes). Pay-to <code>0xB2070a4A874E7141E551890a3642bF7B24a1a148</code>. No account, no API key.</li><li>Disclosure: FMF Tools runs these APIs. This page is written by FMF Tools.</li></ul>
+<h2>Sources</h2>
+<p>Competitor prices were read from the linked official pages on <strong>2026-12-01</strong> (America/Toronto). FMF prices were read the same morning from each host&#x27;s <code>/openapi.json</code> and from an unpaid 402. Machine-readable source list: <code>sources/competitors-2026-12-01.json</code>. No price in this page is estimated.</p>
+<footer>
+<p class="meta">Prices read 2026-12-01 (America/Toronto). Disclosure: FMF Tools sells these APIs. Sources: <a href="sources/competitors-2026-12-01.json">competitors-2026-12-01.json</a> (path is <code>sources/competitors-2026-12-01.json</code> at repo root).</p>
+<p><a href="index.html">Comparison index</a> · <a href="https://tools.fmf-x402.workers.dev/">FMF Tools hub</a> · <a href="https://github.com/GeminiGeorge22/mpp-api-comparisons">GitHub</a></p>
+</footer>
+</body>
+</html>

@@ -26,7 +26,7 @@ FMF Proof is a pay-per-call API for fallback reads and payment checks. You can p
 - [FMF Food Facts](https://geminigeorge22.github.io/mpp-api-comparisons/food-facts.md): $0.001–$0.002 per call, no API key, Tempo MPP + Base x402, MCP https://food-facts.fmf-x402.workers.dev/mcp
 - [Lorcana Sim — Disney Lorcana simulator for your AI: goldfish, ink and draw sims…](https://geminigeorge22.github.io/mpp-api-comparisons/lorcana-sim.md): $0.001–$0.003 per call, no API key, Tempo MPP + Base x402, MCP https://lorcana-sim.fmf-x402.workers.dev/mcp
 - [FMF Tools Web & Data: scrape, SEC, weather, FX, daily facts and HQ packs (no API key, MPP)](https://geminigeorge22.github.io/mpp-api-comparisons/mpp-agent-data.md): $0.001–$0.02 per call, no API key, Tempo MPP + Base x402, MCP https://mpp-agent-data.fmf-x402.workers.dev/mcp
-- [FMF Tools AI: pay-per-call embeddings (5 models), rerank, similarity, classify, sentiment…](https://geminigeorge22.github.io/mpp-api-comparisons/mpp-ai.md): $0.0005–$0.003 per call, no API key, Tempo MPP + Base x402, MCP https://mpp-ai.fmf-x402.workers.dev/mcp
+- [FMF Tools AI: pay-per-call embeddings (5 models), rerank, similarity, classify, sentiment…](https://geminigeorge22.github.io/mpp-api-comparisons/mpp-ai.md): $0.001–$0.003 per call, no API key, Tempo MPP + Base x402, MCP https://mpp-ai.fmf-x402.workers.dev/mcp
 - [Business Docs & Data (MPP + x402): invoice/receipt PDFs with crypto QR, payment URIs…](https://geminigeorge22.github.io/mpp-api-comparisons/mpp-biz.md): $0.001–$0.01 per call, no API key, Tempo MPP + Base x402, MCP https://mpp-biz.fmf-x402.workers.dev/mcp
 - [FMF Tools Browser: pay-per-call screenshots, JS render and PDF (no API key, MPP)](https://geminigeorge22.github.io/mpp-api-comparisons/mpp-browser.md): $0.004–$0.006 per call, no API key, Tempo MPP + Base x402, MCP https://mpp-browser.fmf-x402.workers.dev/mcp
 - [FMF Tools EVM Decoder: pay-per-call calldata and log decoder, any chain, no RPC (no API…](https://geminigeorge22.github.io/mpp-api-comparisons/mpp-chain.md): $0.001–$0.002 per call, no API key, Tempo MPP + Base x402, MCP https://mpp-chain.fmf-x402.workers.dev/mcp
@@ -36,7 +36,7 @@ FMF Proof is a pay-per-call API for fallback reads and payment checks. You can p
 - [FMF Tools Domain & Web Checks: one-call domain health report, RDAP WHOIS, domain age…](https://geminigeorge22.github.io/mpp-api-comparisons/mpp-domain.md): $0.001–$0.005 per call, no API key, Tempo MPP + Base x402, MCP https://mpp-domain.fmf-x402.workers.dev/mcp
 - [FMF Tools Research: pay-per-call papers, FDA labels, trials and LEI (no API key, MPP)](https://geminigeorge22.github.io/mpp-api-comparisons/mpp-research.md): $0.001–$0.003 per call, no API key, Tempo MPP + Base x402, MCP https://mpp-research.fmf-x402.workers.dev/mcp
 - [FMF Tools STT: Deepgram-compatible speech-to-text at $0.008 (no API key, MPP)](https://geminigeorge22.github.io/mpp-api-comparisons/mpp-stt.md): $0.008 per call, no API key, Tempo MPP + Base x402, MCP https://mpp-stt.fmf-x402.workers.dev/mcp
-- [FMF Tools Utilities: pay-per-call DNS, RDAP/WHOIS, SSL, IP/ASN, HTTP headers, data…](https://geminigeorge22.github.io/mpp-api-comparisons/mpp-tools.md): $0.0005–$0.003 per call, no API key, Tempo MPP + Base x402, MCP https://mpp-tools.fmf-x402.workers.dev/mcp
+- [FMF Tools Utilities: pay-per-call DNS, RDAP/WHOIS, SSL, IP/ASN, HTTP headers, data…](https://geminigeorge22.github.io/mpp-api-comparisons/mpp-tools.md): $0.001–$0.003 per call, no API key, Tempo MPP + Base x402, MCP https://mpp-tools.fmf-x402.workers.dev/mcp
 - [FMF Tools Dev & Data Utils: IBAN, GTIN, ISIN, crypto addresses, JWT, hashes, cron, RRULE…](https://geminigeorge22.github.io/mpp-api-comparisons/mpp-utils.md): $0.001 per call, no API key, Tempo MPP + Base x402, MCP https://mpp-utils.fmf-x402.workers.dev/mcp
 - [FMF Tools Wallet Intel: x402 seller revenue check, wallet flows, snapshots on Base (MPP +…](https://geminigeorge22.github.io/mpp-api-comparisons/mpp-walletintel.md): $0.003–$0.02 per call, no API key, Tempo MPP + Base x402, MCP https://mpp-walletintel.fmf-x402.workers.dev/mcp
 - [MTG Sim — Magic: The Gathering simulator for your AI: goldfish, mulligan & draw sims…](https://geminigeorge22.github.io/mpp-api-comparisons/mtg-sim.md): $0.001–$0.003 per call, no API key, Tempo MPP + Base x402, MCP https://mtg-sim.fmf-x402.workers.dev/mcp
@@ -104,3 +104,14 @@ FMF Proof is a pay-per-call API for fallback reads and payment checks. You can p
 ## Q&A
 - https://geminigeorge22.github.io/mpp-api-comparisons/QA.md
 - https://geminigeorge22.github.io/mpp-api-comparisons/qa.jsonl
+
+# Category comparisons (2026-12-01)
+
+FMF prices below were read from live unpaid 402s and /.well-known/x402 on 2026-12-01 (America/Toronto). Settlement amount 1000 = $0.001 USDC on Base for /mpp/embeddings and /mpp/dns/lookup.
+
+- Embeddings: https://geminigeorge22.github.io/mpp-api-comparisons/embeddings-for-agents.html ($0.001 / call; locales: es pt de fr ja zh tr)
+- DNS lookup: https://geminigeorge22.github.io/mpp-api-comparisons/dns-lookup-for-agents.html ($0.001 / call; locales: es pt de fr ja zh tr)
+- Link-check: https://geminigeorge22.github.io/mpp-api-comparisons/link-check-for-agents.html ($0.01 / call; locales: es tr)
+- Idempotency and payment-approval gates: https://geminigeorge22.github.io/mpp-api-comparisons/idempotency-and-payment-gates.html
+- Sources: https://github.com/GeminiGeorge22/mpp-api-comparisons/blob/main/sources/competitors-2026-12-01.json
+

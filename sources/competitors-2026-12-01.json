@@ -1,0 +1,197 @@
+{
+  "retrieved_at": "2026-12-01",
+  "timezone": "America/Toronto",
+  "retrieved_window_et": "2026-12-01 9:28–9:34 AM ET",
+  "method": "Official pages fetched live. No estimated or third-party prices. A price is omitted when the official page did not clearly publish it.",
+  "fmf": {
+    "hub": "https://tools.fmf-x402.workers.dev/",
+    "payTo": "0xB2070a4A874E7141E551890a3642bF7B24a1a148",
+    "asset_base_usdc": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "network": "eip155:8453",
+    "routes": {
+      "/mpp/embeddings": {
+        "host": "https://mpp-ai.fmf-x402.workers.dev",
+        "price_usd": 0.001,
+        "evidence": "OpenAPI x-payment-info.price.amount=0.001; unpaid POST 402 accepts.amount=1000 (6 decimals); ?test=1 body price_usd=0.001",
+        "test": "https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings?test=1",
+        "docs": "https://mpp-ai.fmf-x402.workers.dev/docs",
+        "llms": "https://mpp-ai.fmf-x402.workers.dev/llms.txt",
+        "openapi": "https://mpp-ai.fmf-x402.workers.dev/openapi.json",
+        "mcp": "https://mpp-ai.fmf-x402.workers.dev/mcp"
+      },
+      "/mpp/dns/lookup": {
+        "host": "https://mpp-tools.fmf-x402.workers.dev",
+        "price_usd": 0.001,
+        "evidence": "OpenAPI price.amount=0.001; unpaid POST 402 accepts.amount=1000",
+        "test": "https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup?test=1",
+        "docs": "https://mpp-tools.fmf-x402.workers.dev/docs",
+        "llms": "https://mpp-tools.fmf-x402.workers.dev/llms.txt",
+        "openapi": "https://mpp-tools.fmf-x402.workers.dev/openapi.json",
+        "mcp": "https://mpp-tools.fmf-x402.workers.dev/mcp"
+      },
+      "/v1/web/link-check": {
+        "host": "https://fmf-proof.fmf-x402.workers.dev",
+        "price_usd": 0.01,
+        "evidence": "OpenAPI price.amount=0.01; unpaid POST with urls[] 402 accepts.amount=10000. Bad input {url:...} returned 200 charged=false error=bad_input (no 402).",
+        "test": "https://fmf-proof.fmf-x402.workers.dev/v1/web/link-check?test=1",
+        "openapi": "https://fmf-proof.fmf-x402.workers.dev/openapi.json"
+      },
+      "/wallet/risk": {
+        "host": "https://mpp-walletintel.fmf-x402.workers.dev",
+        "price_usd": 0.01,
+        "evidence": "OpenAPI price.amount=0.01; unpaid POST 402 accepts.amount=10000",
+        "note": "Marketing held until Mark has read I5b (FMF-90). Prices recorded for drafts only."
+      },
+      "/pay/precheck": {
+        "host": "https://mpp-walletintel.fmf-x402.workers.dev",
+        "price_usd": 0.02,
+        "evidence": "OpenAPI price.amount=0.02; unpaid POST 402 accepts.amount=20000",
+        "note": "Marketing held until Mark has read I5b (FMF-90). Prices recorded for drafts only."
+      }
+    },
+    "policy_observed": {
+      "test_query": "?test=1 (and ?sample=1 on some hosts) returns a labelled uncharged sample",
+      "bad_input_before_402": "link-check rejected a malformed body with charged=false and no 402",
+      "trial": "402 bodies advertise one free real call per network (IPv4 or IPv6 /64), for life; failed calls do not use it up"
+    },
+    "stale_public_pages": {
+      "note": "Existing GeminiGeorge22 comparison pages still list embeddings and dns/lookup at $0.0005, verified 2026-11-27. Live 402s on 2026-12-01 are $0.001. Those pages should be updated, not copied.",
+      "urls": [
+        "https://geminigeorge22.github.io/mpp-api-comparisons/mpp-ai.html",
+        "https://geminigeorge22.github.io/mpp-api-comparisons/mpp-tools.html",
+        "https://github.com/GeminiGeorge22/mpp-api-comparisons"
+      ]
+    }
+  },
+  "embeddings_competitors": [
+    {
+      "name": "OpenAI Embeddings API",
+      "paid": true,
+      "signup": "Yes: OpenAI account + API key + billing",
+      "prices": {
+        "text-embedding-3-small": "$0.02 per 1M tokens",
+        "text-embedding-3-large": "$0.13 per 1M tokens",
+        "text-embedding-ada-002": "$0.10 per 1M tokens"
+      },
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "source_date": "2026-12-01",
+      "wins_when": "Sustained high volume. At $0.02/1M tokens, text-embedding-3-small is far cheaper per token than FMF's $0.001 per call once a call embeds more than a handful of tokens. Also offers 1536-d (small) / 3072-d (large) models and a Batch API."
+    },
+    {
+      "name": "Voyage AI text embeddings",
+      "paid": true,
+      "signup": "Yes: account + API key; billed to the account linked to the key",
+      "prices": {
+        "voyage-4-lite": "$0.02 per 1M tokens; 200 million free tokens per account",
+        "voyage-4": "$0.06 per 1M tokens; 200 million free tokens per account",
+        "voyage-4-large": "$0.12 per 1M tokens; 200 million free tokens per account",
+        "voyage-context-4": "$0.12 per 1M tokens; 200 million free tokens per account",
+        "voyage-code-4": "$0.12 per 1M tokens; 200 million free tokens per account",
+        "voyage-finance-2 / voyage-law-2": "$0.12 per 1M tokens; 50 million free tokens per account",
+        "batch": "33% discount vs standard; free-token credits do not apply to Batch API"
+      },
+      "source_url": "https://docs.voyageai.com/docs/pricing",
+      "source_date": "2026-12-01",
+      "wins_when": "Any account holder still inside the 200M (or 50M) free-token grant, and any high-volume user after that at $0.02–$0.12/1M tokens. Specialized finance/law/code models. FMF has no equivalent free-token grant and no multimodal embeddings."
+    },
+    {
+      "name": "Cohere Embed 5",
+      "paid": true,
+      "signup": "Yes: account + API key. Trial keys are free but rate-limited and not permitted for production or commercial use (cohere.com/pricing FAQ). Production keys are pay-as-you-go.",
+      "prices": {
+        "Embed 5 Fast text": "$0.08 per 1M tokens",
+        "Embed 5 Pro text": "$0.12 per 1M tokens",
+        "image (both tiers)": "$0.40 per 1M tokens"
+      },
+      "source_url": "https://cohere.com/blog/embed-5",
+      "source_date": "2026-12-01",
+      "source_note": "Prices taken from Cohere's official Embed 5 announcement (30 Sep 2026), which publishes a pricing table. The cohere.com/pricing page fetched the same day is enterprise/Model Vault focused and does not repeat these per-million embed rates.",
+      "wins_when": "High-volume RAG, 128K context, multimodal inputs, Matryoshka dimensions, shared Pro/Fast index. Needs a production key for commercial use."
+    },
+    {
+      "name": "Google Cloud Vertex AI / Gemini Embedding",
+      "paid": true,
+      "signup": "Yes: Google Cloud project + billing account",
+      "prices": {
+        "Gemini Embedding online Global": "$0.00015 per 1,000 count (table header: Price / 1,000 count (USD))",
+        "Gemini Embedding batch Global": "$0.00012 per 1,000 count",
+        "Embeddings for Text excluding Gemini Embedding, online": "$0.000025 per 1,000 count",
+        "Embeddings for Text excluding Gemini Embedding, batch": "$0.00002 per 1,000 count",
+        "output": "No charge (as printed)"
+      },
+      "source_url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "source_date": "2026-12-01",
+      "source_note": "Quoted exactly as printed. The embedding table header is 'Price / 1,000 count (USD)' and that section does not spell out whether 'count' is tokens or characters. Not converted.",
+      "wins_when": "Already on GCP, batch jobs, multimodal Gemini Embedding 2 (preview prices listed separately on the same page)."
+    },
+    {
+      "name": "Jina Embeddings API",
+      "paid": true,
+      "signup": "Yes: API key required to call the embeddings endpoint (official rate-limit table: w/o API key = blocked)",
+      "prices": null,
+      "source_url": "https://jina.ai/api-dashboard/pricing/",
+      "also": "https://jina.ai/embeddings/",
+      "source_date": "2026-12-01",
+      "source_note": "Official pages confirm the embeddings API is at https://api.jina.ai/v1/embeddings, billed by input tokens, with prepaid token top-ups and rate limits by key tier. A clear current dollars-per-million-tokens figure was not readable on the pages fetched today, so no Jina unit price is quoted."
+    }
+  ],
+  "dns_competitors": [
+    {
+      "name": "DNS Lookup: Bulk DNS Records, MX, SPF and DMARC Checker (publicrecords on Apify)",
+      "paid": true,
+      "signup": "Yes: Apify account + API token (MCP path uses OAuth or a bearer token)",
+      "prices": {
+        "store_page": "from $0.56 / 1,000 domains looked up",
+        "implied_from_rate": "$0.00056 per domain at the 'from' rate; the page says the price gets lower on higher Apify subscription plans"
+      },
+      "source_url": "https://apify.com/publicrecords/dns-lookup",
+      "source_date": "2026-12-01",
+      "wins_when": "Bulk lists (thousands of domains in one run). The 'from' rate is cheaper per domain than FMF's $0.001/call if that rate applies to your plan. Needs an Apify account. This is also an FMF/publicrecords Actor, disclosed as such."
+    },
+    {
+      "name": "Cloudflare 1.1.1.1 public DNS resolver",
+      "paid": false,
+      "signup": "No, for ordinary recursive DNS",
+      "prices": {"resolver": "free public DNS resolver (not a pay-per-call JSON API)"},
+      "source_url": "https://developers.cloudflare.com/1.1.1.1/",
+      "source_date": "2026-12-01",
+      "wins_when": "You only need a recursive resolver (A/AAAA/MX/…). No packed JSON, no SPF/DMARC grading API, no MCP, no x402."
+    },
+    {
+      "name": "Google Public DNS",
+      "paid": false,
+      "signup": "No, for ordinary recursive DNS",
+      "prices": {"resolver": "free public DNS resolver (not a pay-per-call JSON API)"},
+      "source_url": "https://developers.google.com/speed/public-dns",
+      "source_date": "2026-12-01",
+      "wins_when": "Same as Cloudflare 1.1.1.1: free resolution, not an agent-oriented JSON API."
+    },
+    {
+      "name": "WhoisXML API DNS Lookup API",
+      "paid": true,
+      "signup": "Yes: account (product exists at dns-lookup.whoisxmlapi.com)",
+      "prices": null,
+      "source_url": "https://dns-lookup.whoisxmlapi.com/api/pricing",
+      "source_date": "2026-12-01",
+      "source_note": "Official pricing page fetched 2026-12-01 rendered no usable price table (likely JavaScript). No third-party price is quoted."
+    }
+  ],
+  "link_check_competitors": [
+    {
+      "name": "FMF Tools Soft-404 Link Classifier (sister route, not an outside competitor)",
+      "paid": true,
+      "prices": {"listed_on_existing_comparison": "$0.002 per call (2026-11-27 comparison page; not re-checked as a 402 in this pass)"},
+      "source_url": "https://geminigeorge22.github.io/mpp-api-comparisons/soft-404-link-classifier.html",
+      "source_note": "Included so readers can compare two FMF URL-check tools. Outside SaaS broken-link APIs were not quoted because no official public per-call price table was fetched and clearly readable today."
+    }
+  ],
+  "counts": {
+    "embeddings_competitors_considered": 5,
+    "embeddings_with_clear_official_unit_price": 4,
+    "embeddings_paid": 5,
+    "dns_competitors_considered": 4,
+    "dns_with_clear_official_unit_price": 1,
+    "dns_free_resolvers": 2,
+    "dns_paid_price_unreadable": 1
+  }
+}

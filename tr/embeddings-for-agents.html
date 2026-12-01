@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API anahtarı olmadan gömme vektörü: Türkiye’deki bir ajan geliştiricisi için dürüst fiyat</title>
+<meta name="description" content="FMF Tools comparison, prices read 2026-12-01. Disclosure: FMF Tools sells these APIs.">
+<style>
+:root { font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; color: #111; }
+body { max-width: 52rem; margin: 1.5rem auto; padding: 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.5rem; vertical-align: top; }
+th { background: #f4f4f4; text-align: left; }
+pre { background: #f6f6f6; padding: 0.8rem; overflow-x: auto; }
+code { font-family: ui-monospace, monospace; }
+a { color: #0b57d0; }
+.meta { color: #444; font-size: 0.9rem; }
+footer { margin-top: 2rem; border-top: 1px solid #ddd; padding-top: 1rem; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>API anahtarı olmadan gömme vektörü: Türkiye’deki bir ajan geliştiricisi için dürüst fiyat</h1>
+<p>2026-11-25’te FMF embeddings rotasına gerçekten tekrar tekrar ödeme yapan tek dış cüzdan, bir Node istemcisinden geldi ve ülke kodu <strong>TR</strong> idi (Frankfurt colo). Bu sayfa o senaryo için yazıldı: kartla OpenAI / Voyage hesabı açmak sürtünmeliyse, USDC ile cüzdan üzerinden <strong>çağrı başı 0,001 USD</strong> ödenebilir.</p>
+<p>FMF: <code>https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings</code>. Fiyat, 2026-12-01 Toronto saatiyle ödenmemiş 402 (<code>amount=1000</code>) ve OpenAPI’den. Ücretsiz örnek: <code>?test=1</code>. Örnekteki varsayılan model: bge-m3, 1024 boyut. Hesap yok, anahtar yok.</p>
+<h2>Hacimde kaybettiğimiz yer (resmi sayfalar, 2026-12-01)</h2>
+<ul><li>OpenAI <code>text-embedding-3-small</code>: <strong>1M token başına 0,02 USD</strong> (<code>3-large</code> 0,13; <code>ada-002</code> 0,10). https://developers.openai.com/api/docs/pricing — Bir FMF çağrısı, small modelde 50.000 token’lık ücrete denk.</li><li>Voyage: hesap başına <strong>200M ücretsiz token</strong>, sonra <code>voyage-4-lite</code> 1M başına 0,02 USD. https://docs.voyageai.com/docs/pricing</li><li>Cohere Embed 5 Fast/Pro: metin 1M başına 0,08 / 0,12 USD (https://cohere.com/blog/embed-5). Deneme anahtarları ticari / üretim için değil (https://cohere.com/pricing SSS).</li><li>Google Cloud Gemini Embedding: resmi tabloda online Global <strong>1.000 count başına 0,00015 USD</strong>; &quot;count&quot; birimi o bölümde açıkça tanımlanmamış, çevirmiyoruz. https://cloud.google.com/vertex-ai/generative-ai/pricing</li><li>Jina: API anahtarı zorunlu; bugün okunan resmi sayfada net 1M fiyatı yok, rakam uydurmuyoruz.</li></ul>
+<p>Beş ücretli rakip; dördünde net resmi birim fiyat var. Büyük bir korpusu indeksleyecekseniz FMF’yi seçmeyin. Engel «hesap + kart + anahtar» ise, cüzdanla kapanan yol FMF’dir. Tescilli modellerden daha iyi retrieval iddia etmiyoruz.</p>
+<pre><code>curl -sS &#x27;https://mpp-ai.fmf-x402.workers.dev/mpp/embeddings?test=1&#x27;</code></pre>
+<p>MCP: <code>https://mpp-ai.fmf-x402.workers.dev/mcp</code>. Bu sayfayı FMF Tools yazdı. Tek alıcının referrer’ı boştu; TR vurgusu yalnızca gözlenen ülke koduna dayanır, o cüzdanın kimliği bilinmiyor.</p>
+<footer>
+<p class="meta">Prices read 2026-12-01 (America/Toronto). Disclosure: FMF Tools sells these APIs. Sources: <a href="../sources/competitors-2026-12-01.json">competitors-2026-12-01.json</a> (path is <code>sources/competitors-2026-12-01.json</code> at repo root).</p>
+<p><a href="../index.html">Comparison index</a> · <a href="https://tools.fmf-x402.workers.dev/">FMF Tools hub</a> · <a href="https://github.com/GeminiGeorge22/mpp-api-comparisons">GitHub</a></p>
+</footer>
+</body>
+</html>

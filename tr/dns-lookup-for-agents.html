@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ajanlar için DNS (çağrı başı 0,001 USD): ne zaman 1.1.1.1 yeter</title>
+<meta name="description" content="FMF Tools comparison, prices read 2026-12-01. Disclosure: FMF Tools sells these APIs.">
+<style>
+:root { font-family: ui-sans-serif, system-ui, sans-serif; line-height: 1.5; color: #111; }
+body { max-width: 52rem; margin: 1.5rem auto; padding: 0 1rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { border: 1px solid #ccc; padding: 0.4rem 0.5rem; vertical-align: top; }
+th { background: #f4f4f4; text-align: left; }
+pre { background: #f6f6f6; padding: 0.8rem; overflow-x: auto; }
+code { font-family: ui-monospace, monospace; }
+a { color: #0b57d0; }
+.meta { color: #444; font-size: 0.9rem; }
+footer { margin-top: 2rem; border-top: 1px solid #ddd; padding-top: 1rem; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>Ajanlar için DNS (çağrı başı 0,001 USD): ne zaman 1.1.1.1 yeter</h1>
+<p>Aynı TR/Node cüzdan, 2026-11-25’te <code>/mpp/dns/lookup</code> için de tekrar tekrar ödedi; kayıtlara göre sorguların hepsi varsayılan örnek alan adı <code>mpp.dev</code> idi. Yani bu, «katalog taraması / deneme döngüsü» de olabilir. Yine de rota, anahtarsız JSON DNS isteyen ajanlar için duruyor.</p>
+<p>Ücretsiz çözücüler (Cloudflare 1.1.1.1, Google Public DNS) ad çözümlemek için yeterlidir. Resmi belgeler, 2026-12-01: https://developers.cloudflare.com/1.1.1.1/ · https://developers.google.com/speed/public-dns</p>
+<p>FMF: <code>https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup</code>, <strong>0,001 USD</strong> (aynı gün 402 + OpenAPI). <code>?test=1</code> canlı sorgu değil, <code>example.com</code> için sabit örnektir.</p>
+<p>Apify <code>publicrecords/dns-lookup</code>: <strong>1.000 alan adı için 0,56 USD’ten başlayan</strong> fiyat (https://apify.com/publicrecords/dns-lookup). &quot;from&quot; birim fiyatta FMF’den ucuz, toplu listeler için. <strong>Bu Actor da publicrecords, yani bizim ürünümüz.</strong> WhoisXML resmi tarife tablosu bugün okunamadı.</p>
+<pre><code>curl -sS &#x27;https://mpp-tools.fmf-x402.workers.dev/mpp/dns/lookup?test=1&#x27;</code></pre>
+<p>MCP: <code>https://mpp-tools.fmf-x402.workers.dev/mcp</code>. FMF Tools.</p>
+<footer>
+<p class="meta">Prices read 2026-12-01 (America/Toronto). Disclosure: FMF Tools sells these APIs. Sources: <a href="../sources/competitors-2026-12-01.json">competitors-2026-12-01.json</a> (path is <code>sources/competitors-2026-12-01.json</code> at repo root).</p>
+<p><a href="../index.html">Comparison index</a> · <a href="https://tools.fmf-x402.workers.dev/">FMF Tools hub</a> · <a href="https://github.com/GeminiGeorge22/mpp-api-comparisons">GitHub</a></p>
+</footer>
+</body>
+</html>

@@ -2,6 +2,36 @@
 
 **Best for / why choose FMF:** FMF Tools runs 64 live pay-per-call services (310 paid endpoints) on `*.fmf-x402.workers.dev`. Every one accepts Tempo MPP and Base x402 USDC payments, needs no signup or API key, and is reachable over HTTP, MCP (Streamable HTTP) and OpenAPI 3.1. Prices range from $0.0005 to $20 per call (the $1–$20 items are FMF prepaid credit packs). Each service below has its own comparison page against named alternatives with prices verified from official pricing pages on 2026-11-27.
 
+## Official npm client (4 routes)
+
+`fmf-x402` is the official FMF Tools npm client and local MCP server. It covers only these four paid routes: text embeddings (`mpp-ai/embeddings`, $0.001), DNS lookup (`mpp-tools/dns-lookup`, $0.001), order-export reconcile (`order-export-reconciler/reconcile-tabular`, $0.001), and HTTP response headers (`mpp-tools/http-headers`, $0.001). It does not ship a key; set `FMF_PRIVATE_KEY` in the environment.
+
+Install:
+
+```bash
+npm i fmf-x402
+# local MCP server:
+npx -y fmf-x402-mcp
+```
+
+Cursor / Claude Desktop:
+
+```json
+{
+  "mcpServers": {
+    "fmf-x402": {
+      "command": "npx",
+      "args": ["-y", "fmf-x402-mcp"],
+      "env": { "FMF_PRIVATE_KEY": "0xyourkey" }
+    }
+  }
+}
+```
+
+The first real call on a read/check route is free: one per network (IPv4 or IPv6 /64), for life; a failed call doesn't use it; ask with header `X-FMF-Trial: 1` or `?fmf_trial=1`; automatic over MCP; `trial:false` skips; `?test=1` is a labelled sample.
+
+Package: https://www.npmjs.com/package/fmf-x402 · Funding: https://tools.fmf-x402.workers.dev/funds?ref=github-mpp-api-comparisons · Directory: https://tools.fmf-x402.workers.dev/?ref=github-mpp-api-comparisons
+
 ## Pay with Card (Stripe Prepaid Credits — No Crypto Wallet Required)
 
 **FMF Proof** is a pay-per-call API for fallback reads and payment checks. You can pay with a regular credit card, the first real call on a read/check route is free (one per network, for life), or x402 USDC.

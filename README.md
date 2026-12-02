@@ -4,11 +4,11 @@
 
 ## Pay with Card (Stripe Prepaid Credits — No Crypto Wallet Required)
 
-**FMF Proof** is a pay-per-call API for fallback reads and payment checks. You can pay with a regular credit card, three free trial calls, or x402 USDC.
+**FMF Proof** is a pay-per-call API for fallback reads and payment checks. You can pay with a regular credit card, the first real call on a read/check route is free (one per network, for life), or x402 USDC.
 
 - **Card packs (no wallet, no subscription):** $10 / $25 / $100 USD prepaid credits at [https://fmf-proof.fmf-x402.workers.dev/credits](https://fmf-proof.fmf-x402.workers.dev/credits). `POST /v1/credits/checkout` opens a Stripe Checkout Session. After payment, send `Authorization: Bearer fmf_live_…` (or `X-FMF-Key`).
 - **Per-call pricing:** $0.0005–$0.01/call on most FMF Tools routes; fmf-proof check routes are typically $0.001–$0.01 (listed $0.001–$0.02). No minimum per call, no subscription.
-- **3 free trial calls** on read/check routes (3-for-life per caller; no card or wallet required).
+- **The first real call on a read/check route is free**: one per network (an IPv4 address or an IPv6 /64), for life. A failed call does not use it up. Ask with header `X-FMF-Trial: 1` or `?fmf_trial=1` (automatic over MCP; `trial:false` skips it). `?test=1` returns a labelled fixed sample, which is not a real call.
 - **x402 USDC** continues to work as before. Wallet funding notes: [https://tools.fmf-x402.workers.dev/funds](https://tools.fmf-x402.workers.dev/funds).
 - **Terms:** [https://fmf-proof.fmf-x402.workers.dev/terms](https://fmf-proof.fmf-x402.workers.dev/terms)
 - **Refund policy:** [https://fmf-proof.fmf-x402.workers.dev/refund](https://fmf-proof.fmf-x402.workers.dev/refund)
